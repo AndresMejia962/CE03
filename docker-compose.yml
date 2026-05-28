@@ -1,0 +1,49 @@
+version: '3.8'
+
+services:
+  master:
+    build: .
+    image: mpi-base
+    hostname: master
+    container_name: mpi-master
+    volumes:
+      - .:/workspace
+    networks:
+      - mpi-net
+
+  worker1:
+    image: mpi-base
+    depends_on:
+      - master
+    hostname: worker1
+    container_name: mpi-worker1
+    volumes:
+      - .:/workspace
+    networks:
+      - mpi-net
+
+  worker2:
+    image: mpi-base
+    depends_on:
+      - master
+    hostname: worker2
+    container_name: mpi-worker2
+    volumes:
+      - .:/workspace
+    networks:
+      - mpi-net
+
+  worker3:
+    image: mpi-base
+    depends_on:
+      - master
+    hostname: worker3
+    container_name: mpi-worker3
+    volumes:
+      - .:/workspace
+    networks:
+      - mpi-net
+
+networks:
+  mpi-net:
+    driver: bridge

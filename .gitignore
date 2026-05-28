@@ -1,0 +1,8 @@
+bin/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Outputs regenerables (puedes versionarlos si lo prefieres)
+results/
+plots/

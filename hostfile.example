@@ -1,0 +1,6 @@
+# FILE: hostfile.example
+# Reemplace node01, node02 y node03 con los hostnames o direcciones IP reales de su cluster.
+# Se requieren 3 nodos físicos mínimo.
+node01 slots=8
+node02 slots=8
+node03 slots=8

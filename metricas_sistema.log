@@ -1,0 +1,2555 @@
+top - 04:20:08 up  4:47,  0 users,  load average: 0.99, 1.46, 1.85
+Tasks:   8 total,   4 running,   4 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.9 us, 12.7 sy,  0.0 ni, 76.2 id,  0.0 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,    205.7 free,   3213.4 used,   4496.0 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4493.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1414 root      20   0  153892   5424   1484 R  46.7   0.1   0:00.07 mpirun
+ 1415 root      20   0  153892   5424   1484 R  46.7   0.1   0:00.07 mpirun
+ 1416 root      20   0  153892   5424   1484 R  46.7   0.1   0:00.07 mpirun
+ 1410 root      20   0  153892  17364  13424 S  33.3   0.2   0:00.05 mpirun
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.09 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3688   3232 S   0.0   0.0   0:00.00 run_experiments
+ 1408 root      20   0    7236   3352   2840 R   0.0   0.0   0:00.00 top
+
+top - 04:20:10 up  4:47,  0 users,  load average: 1.15, 1.48, 1.85
+Tasks:   8 total,   1 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.7 us, 12.0 sy,  0.0 ni, 76.9 id,  0.8 wa,  0.0 hi,  1.6 si,  0.0 st
+MiB Mem :   7915.1 total,    205.7 free,   3213.4 used,   4496.0 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4493.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1437 root      20   0   11052   7644   6268 S  13.0   0.1   0:00.26 ssh
+ 1438 root      20   0   11052   7444   6064 S  13.0   0.1   0:00.26 ssh
+ 1439 root      20   0   11052   7652   6280 S  13.0   0.1   0:00.26 ssh
+ 1433 root      20   0  153892  17548  13608 S   2.5   0.2   0:00.05 mpirun
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.09 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3692   3232 S   0.0   0.0   0:00.00 run_experiments
+ 1408 root      20   0    7236   3360   2840 R   0.0   0.0   0:00.00 top
+
+top - 04:20:12 up  4:48,  0 users,  load average: 1.15, 1.48, 1.85
+Tasks:   8 total,   1 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.3 us, 13.0 sy,  0.0 ni, 71.6 id,  0.0 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,    240.9 free,   3177.8 used,   4496.4 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4528.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1460 root      20   0   11312   8036   6340 S  13.5   0.1   0:00.27 ssh
+ 1461 root      20   0   11312   7808   6112 S  13.5   0.1   0:00.27 ssh
+ 1459 root      20   0   11312   8024   6328 S  13.0   0.1   0:00.26 ssh
+ 1455 root      20   0  153892  17244  13300 S   2.5   0.2   0:00.05 mpirun
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.09 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3692   3232 S   0.0   0.0   0:00.00 run_experiments
+ 1408 root      20   0    7236   3360   2840 R   0.0   0.0   0:00.00 top
+
+top - 04:20:14 up  4:48,  0 users,  load average: 1.15, 1.48, 1.85
+Tasks:   9 total,   1 running,   8 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.6 us, 15.4 sy,  0.0 ni, 68.8 id,  0.0 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,    240.9 free,   3177.8 used,   4496.4 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4528.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1481 root      20   0   11312   8096   6400 S  15.5   0.1   0:00.31 ssh
+ 1482 root      20   0   11312   8000   6304 S  15.5   0.1   0:00.31 ssh
+ 1483 root      20   0   11312   7864   6172 S  15.0   0.1   0:00.30 ssh
+ 1477 root      20   0  293304  27028  22672 S   4.0   0.3   0:00.08 mpirun
+ 1484 root      20   0  184668  14460  11392 S   1.0   0.2   0:00.02 mm_mpi
+ 1404 root      20   0    4496   3692   3232 S   0.5   0.0   0:00.01 run_experiments
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.09 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1408 root      20   0    7236   3360   2840 R   0.0   0.0   0:00.00 top
+
+top - 04:20:16 up  4:48,  0 users,  load average: 1.22, 1.49, 1.85
+Tasks:   9 total,   1 running,   8 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.0 us, 11.1 sy,  0.0 ni, 79.6 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    177.2 free,   3209.3 used,   4528.6 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4496.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1505 root      20   0   11312   8000   6304 S  13.9   0.1   0:00.28 ssh
+ 1504 root      20   0   11312   8028   6332 S  13.4   0.1   0:00.27 ssh
+ 1503 root      20   0   11312   8100   6404 S  12.9   0.1   0:00.26 ssh
+ 1499 root      20   0  293304  27036  22680 S   5.0   0.3   0:00.10 mpirun
+ 1506 root      20   0  182516  14228  11012 S   4.5   0.2   0:00.09 mm_mpi
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.09 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3696   3232 S   0.0   0.0   0:00.01 run_experiments
+ 1408 root      20   0    7236   3360   2840 R   0.0   0.0   0:00.00 top
+
+top - 04:20:18 up  4:48,  0 users,  load average: 1.22, 1.49, 1.85
+Tasks:   8 total,   4 running,   4 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.8 us, 11.1 sy,  0.0 ni, 77.7 id,  0.0 wa,  0.0 hi,  1.4 si,  0.0 st
+MiB Mem :   7915.1 total,    177.2 free,   3209.3 used,   4528.6 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4496.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1536 root      20   0  153892   5436   1496 R   3.0   0.1   0:00.06 mpirun
+ 1537 root      20   0  153892   5436   1496 R   3.0   0.1   0:00.06 mpirun
+ 1538 root      20   0  153892   5436   1496 R   3.0   0.1   0:00.06 mpirun
+ 1532 root      20   0  153892  17396  13456 S   2.5   0.2   0:00.05 mpirun
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.09 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3696   3232 S   0.0   0.0   0:00.01 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.00 top
+
+top - 04:20:20 up  4:48,  0 users,  load average: 1.52, 1.55, 1.87
+Tasks:   8 total,   4 running,   4 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.1 us, 12.0 sy,  0.0 ni, 77.7 id,  0.0 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,    358.7 free,   3059.5 used,   4496.9 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4646.7 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1559 root      20   0  153892   5436   1496 R  10.0   0.1   0:00.20 mpirun
+ 1561 root      20   0  153892   5436   1496 R  10.0   0.1   0:00.20 mpirun
+ 1560 root      20   0  153892   5436   1496 R   9.5   0.1   0:00.19 mpirun
+ 1555 root      20   0  153892  17392  13452 S   2.5   0.2   0:00.05 mpirun
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.09 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3696   3232 S   0.0   0.0   0:00.01 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.00 top
+
+top - 04:20:22 up  4:48,  0 users,  load average: 1.52, 1.55, 1.87
+Tasks:   8 total,   4 running,   4 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.4 us, 12.8 sy,  0.0 ni, 74.4 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    358.7 free,   3059.5 used,   4496.9 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4646.7 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1581 root      20   0  153892   5444   1500 R   9.5   0.1   0:00.19 mpirun
+ 1582 root      20   0  153892   5444   1500 R   9.5   0.1   0:00.19 mpirun
+ 1583 root      20   0  153892   5444   1500 R   9.5   0.1   0:00.19 mpirun
+ 1577 root      20   0  153892  17432  13488 S   2.5   0.2   0:00.05 mpirun
+ 1404 root      20   0    4496   3696   3232 S   0.5   0.0   0:00.02 run_experiments
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.09 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.00 top
+
+top - 04:20:24 up  4:48,  0 users,  load average: 1.52, 1.55, 1.87
+Tasks:   8 total,   4 running,   4 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.1 us, 13.6 sy,  0.0 ni, 73.9 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    365.9 free,   3052.3 used,   4496.8 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4654.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1603 root      20   0  153892   5336   1396 R  11.5   0.1   0:00.23 mpirun
+ 1604 root      20   0  153892   5336   1396 R  11.5   0.1   0:00.23 mpirun
+ 1605 root      20   0  153892   5336   1396 R  11.0   0.1   0:00.22 mpirun
+ 1599 root      20   0  153892  17480  13540 S   3.5   0.2   0:00.07 mpirun
+    1 root      20   0   15436   8360   7324 S   0.5   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3696   3232 S   0.0   0.0   0:00.02 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.00 top
+
+top - 04:20:26 up  4:48,  0 users,  load average: 1.64, 1.58, 1.88
+Tasks:   8 total,   1 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.3 us, 11.3 sy,  0.0 ni, 79.2 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st
+MiB Mem :   7915.1 total,    365.9 free,   3052.3 used,   4496.8 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4654.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1625 root      20   0   11312   7872   6196 S  13.4   0.1   0:00.27 ssh
+ 1627 root      20   0   11312   7952   6276 S  12.9   0.1   0:00.26 ssh
+ 1626 root      20   0   11312   8064   6388 S  12.4   0.1   0:00.25 ssh
+ 1621 root      20   0  153892  17292  13352 S   2.0   0.2   0:00.04 mpirun
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3696   3232 S   0.0   0.0   0:00.02 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.00 top
+
+top - 04:20:28 up  4:48,  0 users,  load average: 1.64, 1.58, 1.88
+Tasks:   8 total,   1 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.6 us, 10.5 sy,  0.0 ni, 79.5 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    335.8 free,   3082.3 used,   4496.9 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4624.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1649 root      20   0   11312   8124   6428 S  13.5   0.1   0:00.27 ssh
+ 1647 root      20   0   11312   8064   6368 S  13.0   0.1   0:00.26 ssh
+ 1648 root      20   0   11312   7996   6300 S  13.0   0.1   0:00.26 ssh
+ 1643 root      20   0  219560  18460  14336 S   2.5   0.2   0:00.05 mpirun
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3696   3232 S   0.0   0.0   0:00.02 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.00 top
+
+top - 04:20:31 up  4:48,  0 users,  load average: 1.91, 1.63, 1.90
+Tasks:   8 total,   1 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.5 us, 11.0 sy,  0.0 ni, 76.0 id,  0.1 wa,  0.0 hi,  1.5 si,  0.0 st
+MiB Mem :   7915.1 total,    354.2 free,   3064.0 used,   4496.9 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4642.5 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1670 root      20   0   11052   7584   6200 S  14.0   0.1   0:00.28 ssh
+ 1671 root      20   0   11052   7668   6280 S  14.0   0.1   0:00.28 ssh
+ 1672 root      20   0   11052   7644   6256 S  13.5   0.1   0:00.27 ssh
+ 1666 root      20   0  153892  17428  13488 S   3.0   0.2   0:00.06 mpirun
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3696   3232 S   0.0   0.0   0:00.02 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.00 top
+
+top - 04:20:33 up  4:48,  0 users,  load average: 1.91, 1.63, 1.90
+Tasks:   8 total,   4 running,   4 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.6 us, 12.4 sy,  0.0 ni, 72.6 id,  0.0 wa,  0.0 hi,  1.4 si,  0.0 st
+MiB Mem :   7915.1 total,    354.2 free,   3064.0 used,   4496.9 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4642.5 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1692 root      20   0  153892   5436   1492 R   4.0   0.1   0:00.08 mpirun
+ 1693 root      20   0  153892   5436   1492 R   4.0   0.1   0:00.08 mpirun
+ 1694 root      20   0  153892   5436   1492 R   4.0   0.1   0:00.08 mpirun
+ 1688 root      20   0  153892  17464  13520 S   2.5   0.2   0:00.05 mpirun
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3696   3232 S   0.0   0.0   0:00.02 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.00 top
+
+top - 04:20:35 up  4:48,  0 users,  load average: 1.91, 1.63, 1.90
+Tasks:   8 total,   1 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 22.8 us, 22.2 sy,  0.0 ni, 53.6 id,  0.2 wa,  0.0 hi,  1.2 si,  0.0 st
+MiB Mem :   7915.1 total,    325.4 free,   3088.9 used,   4500.8 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4617.7 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1704 root      20   0   11312   8048   6356 S  15.4   0.1   0:00.31 ssh
+ 1703 root      20   0   11312   7896   6200 S  14.9   0.1   0:00.30 ssh
+ 1705 root      20   0   11312   7904   6208 S  14.9   0.1   0:00.30 ssh
+ 1699 root      20   0  285112  18780  14420 S   4.5   0.2   0:00.09 mpirun
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3696   3232 S   0.0   0.0   0:00.02 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.00 top
+
+top - 04:20:37 up  4:48,  0 users,  load average: 1.76, 1.61, 1.89
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.2 us, 11.5 sy,  0.0 ni, 77.6 id,  0.0 wa,  0.0 hi,  1.7 si,  0.0 st
+MiB Mem :   7915.1 total,    325.4 free,   3088.9 used,   4500.8 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4617.7 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1726 root      20   0   11312   8132   6440 S  14.0   0.1   0:00.28 ssh
+ 1725 root      20   0   11312   8068   6372 S  13.5   0.1   0:00.27 ssh
+ 1727 root      20   0   11312   8200   6508 S  13.5   0.1   0:00.27 ssh
+ 1728 root      20   0  202696  27824  11972 R   5.0   0.3   0:00.10 mm_mpi
+ 1721 root      20   0  293304  26992  22636 S   4.0   0.3   0:00.08 mpirun
+ 1408 root      20   0    7236   3364   2840 R   0.5   0.0   0:00.01 top
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3696   3232 S   0.0   0.0   0:00.02 run_experiments
+
+top - 04:20:39 up  4:48,  0 users,  load average: 1.76, 1.61, 1.89
+Tasks:   9 total,   1 running,   8 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.8 us, 10.6 sy,  0.0 ni, 79.4 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    278.0 free,   3107.9 used,   4529.2 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4598.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1748 root      20   0   11312   7996   6304 S  14.4   0.1   0:00.29 ssh
+ 1747 root      20   0   11312   7860   6164 S  13.9   0.1   0:00.28 ssh
+ 1749 root      20   0   11312   8084   6388 S  13.9   0.1   0:00.28 ssh
+ 1743 root      20   0  293304  27028  22672 S   4.0   0.3   0:00.08 mpirun
+ 1750 root      20   0  185064  15296  12000 S   1.5   0.2   0:00.03 mm_mpi
+ 1404 root      20   0    4496   3696   3232 S   0.5   0.0   0:00.03 run_experiments
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.01 top
+
+top - 04:20:41 up  4:48,  0 users,  load average: 1.86, 1.63, 1.89
+Tasks:   9 total,   1 running,   8 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.4 us, 12.1 sy,  0.0 ni, 73.0 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st
+MiB Mem :   7915.1 total,    278.0 free,   3107.9 used,   4529.2 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4598.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1771 root      20   0   11312   8056   6360 S  14.5   0.1   0:00.29 ssh
+ 1769 root      20   0   11312   8004   6312 S  14.0   0.1   0:00.28 ssh
+ 1770 root      20   0   11312   7940   6248 S  14.0   0.1   0:00.28 ssh
+ 1765 root      20   0  293304  27124  22772 S   4.5   0.3   0:00.09 mpirun
+ 1772 root      20   0  184668  14624  11560 S   0.5   0.2   0:00.01 mm_mpi
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3696   3232 S   0.0   0.0   0:00.03 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.01 top
+
+top - 04:20:43 up  4:48,  0 users,  load average: 1.86, 1.63, 1.89
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.0 us,  8.3 sy,  0.0 ni, 75.7 id,  0.0 wa,  0.0 hi,  1.0 si,  0.0 st
+MiB Mem :   7915.1 total,    265.6 free,   3120.2 used,   4529.2 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4586.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1780 root      20   0   11312   8008   6312 S  14.0   0.1   0:00.28 ssh
+ 1781 root      20   0   11312   8056   6364 S  14.0   0.1   0:00.28 ssh
+ 1782 root      20   0   11312   7812   6120 S  13.5   0.1   0:00.27 ssh
+ 1776 root      20   0  293304  27016  22660 S   3.5   0.3   0:00.07 mpirun
+ 1783 root      20   0  185196  14516  11400 R   1.5   0.2   0:00.03 mm_mpi
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.03 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.01 top
+
+top - 04:20:45 up  4:48,  0 users,  load average: 1.86, 1.63, 1.89
+Tasks:   8 total,   4 running,   4 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 21.0 us, 12.1 sy,  0.0 ni, 66.1 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st
+MiB Mem :   7915.1 total,    265.6 free,   3120.2 used,   4529.2 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4586.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1794 root      20   0  153892   5436   1492 R   9.0   0.1   0:00.18 mpirun
+ 1792 root      20   0  153892   5436   1492 R   8.5   0.1   0:00.17 mpirun
+ 1793 root      20   0  153892   5436   1492 R   8.5   0.1   0:00.17 mpirun
+ 1788 root      20   0  153892  17444  13500 S   4.0   0.2   0:00.08 mpirun
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.03 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.01 top
+
+top - 04:20:47 up  4:48,  0 users,  load average: 2.83, 1.83, 1.96
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.7 us,  7.1 sy,  0.0 ni, 78.2 id,  0.0 wa,  0.0 hi,  1.0 si,  0.0 st
+MiB Mem :   7915.1 total,    328.4 free,   3089.6 used,   4497.1 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4616.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.03 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.01 top
+ 1799 root      20   0   44296   7668   6480 R   0.0   0.1   0:00.00 mpirun
+
+top - 04:20:49 up  4:48,  0 users,  load average: 2.83, 1.83, 1.96
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.4 us,  7.4 sy,  0.0 ni, 79.6 id,  0.0 wa,  0.0 hi,  1.6 si,  0.0 st
+MiB Mem :   7915.1 total,    328.4 free,   3089.6 used,   4497.1 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4616.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1809 root      20   0   62788  57996   1084 R  38.3   0.7   0:00.77 mm_serial
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.03 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.01 top
+
+top - 04:20:51 up  4:48,  0 users,  load average: 2.68, 1.82, 1.95
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.1 us, 10.1 sy,  0.0 ni, 73.1 id,  0.0 wa,  0.0 hi,  1.6 si,  0.0 st
+MiB Mem :   7915.1 total,    279.5 free,   3138.2 used,   4497.3 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4568.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1820 root      20   0   62788  53300   1192 R  29.0   0.7   0:00.58 mm_serial
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.03 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.01 top
+
+top - 04:20:53 up  4:48,  0 users,  load average: 2.68, 1.82, 1.95
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.7 us,  9.2 sy,  0.0 ni, 74.9 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st
+MiB Mem :   7915.1 total,    279.5 free,   3138.2 used,   4497.3 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4568.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1831 root      20   0   62788  48472   1164 R  19.5   0.6   0:00.39 mm_serial
+ 1404 root      20   0    4496   3700   3232 S   0.5   0.0   0:00.04 run_experiments
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.01 top
+
+top - 04:20:55 up  4:48,  0 users,  load average: 2.68, 1.82, 1.95
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 18.0 us, 12.0 sy,  0.0 ni, 68.7 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    281.0 free,   3136.9 used,   4497.1 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4569.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1842 root      20   0   62788  31436   1104 R   3.0   0.4   0:00.06 mm_serial
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.01 top
+
+top - 04:20:57 up  4:48,  0 users,  load average: 2.55, 1.81, 1.95
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.0 us,  7.0 sy,  0.0 ni, 78.7 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    281.0 free,   3136.9 used,   4497.1 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4569.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1850 root      20   0  255200  65372  12168 R  18.5   0.8   0:00.37 mm_mpi
+ 1849 root      20   0   11312   8100   6404 S  13.5   0.1   0:00.27 ssh
+ 1848 root      20   0   11312   7932   6236 S  13.0   0.1   0:00.26 ssh
+ 1847 root      20   0   11312   8144   6452 S  12.5   0.1   0:00.25 ssh
+ 1843 root      20   0  293304  26944  22584 S   5.5   0.3   0:00.11 mpirun
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.01 top
+
+top - 04:20:59 up  4:48,  0 users,  load average: 2.55, 1.81, 1.95
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.1 us,  7.6 sy,  0.0 ni, 79.4 id,  0.0 wa,  0.0 hi,  0.9 si,  0.0 st
+MiB Mem :   7915.1 total,    109.3 free,   3276.4 used,   4529.4 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4430.1 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1860 root      20   0   11312   8044   6348 S  13.9   0.1   0:00.28 ssh
+ 1858 root      20   0   11312   7864   6168 S  12.9   0.1   0:00.26 ssh
+ 1859 root      20   0   11312   7992   6296 S  12.9   0.1   0:00.26 ssh
+ 1861 root      20   0  255200  62088  12080 R  11.4   0.8   0:00.23 mm_mpi
+ 1854 root      20   0  293304  26844  22488 S   3.5   0.3   0:00.07 mpirun
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.01 top
+
+top - 04:21:02 up  4:48,  0 users,  load average: 2.66, 1.84, 1.96
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.9 us,  8.6 sy,  0.0 ni, 75.0 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st
+MiB Mem :   7915.1 total,    222.2 free,   3163.6 used,   4529.3 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4542.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1870 root      20   0   11312   8100   6408 S  14.0   0.1   0:00.28 ssh
+ 1869 root      20   0   11312   7904   6212 S  13.5   0.1   0:00.27 ssh
+ 1871 root      20   0   11312   7952   6260 S  13.0   0.1   0:00.26 ssh
+ 1865 root      20   0  293304  27076  22716 S   3.5   0.3   0:00.07 mpirun
+ 1872 root      20   0  255052  28136  11592 R   2.5   0.3   0:00.05 mm_mpi
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.01 top
+
+top - 04:21:04 up  4:48,  0 users,  load average: 2.66, 1.84, 1.96
+Tasks:   9 total,   1 running,   8 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.2 us,  7.3 sy,  0.0 ni, 79.2 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    222.2 free,   3163.6 used,   4529.3 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4542.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1880 root      20   0   11312   8136   6440 S  14.0   0.1   0:00.28 ssh
+ 1881 root      20   0   11312   8048   6352 S  14.0   0.1   0:00.28 ssh
+ 1882 root      20   0   11312   7840   6144 S  14.0   0.1   0:00.28 ssh
+ 1876 root      20   0  293304  27032  22676 S   3.5   0.3   0:00.07 mpirun
+ 1883 root      20   0  185196  14776  11660 S   1.0   0.2   0:00.02 mm_mpi
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.01 top
+
+top - 04:21:06 up  4:48,  0 users,  load average: 2.66, 1.84, 1.96
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 16.1 us, 10.1 sy,  0.0 ni, 72.9 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st
+MiB Mem :   7915.1 total,    310.6 free,   3107.2 used,   4497.3 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4599.4 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1892 root      20   0   11312   8184   6488 S  15.0   0.1   0:00.30 ssh
+ 1891 root      20   0   11312   8132   6440 S  14.5   0.1   0:00.29 ssh
+ 1893 root      20   0   11312   8100   6404 S  14.5   0.1   0:00.29 ssh
+ 1887 root      20   0  219576  18708  14412 S   4.0   0.2   0:00.08 mpirun
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.01 top
+ 1894 root      20   0   99240  11856   9852 R   0.0   0.1   0:00.00 mm_mpi
+
+top - 04:21:08 up  4:48,  0 users,  load average: 2.53, 1.83, 1.95
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.4 us,  4.7 sy,  0.0 ni, 80.7 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st
+MiB Mem :   7915.1 total,    310.6 free,   3107.2 used,   4497.3 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4599.4 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1897 root      20   0  213724 156900   1164 R  68.0   1.9   0:01.36 mm_serial
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.01 top
+
+top - 04:21:10 up  4:48,  0 users,  load average: 2.53, 1.83, 1.95
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.2 us,  1.8 sy,  0.0 ni, 86.2 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st
+MiB Mem :   7915.1 total,    167.0 free,   3250.5 used,   4497.6 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4456.0 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1897 root      20   0  213724 182400   1164 R 100.0   2.3   0:03.43 mm_serial
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.01 top
+
+top - 04:21:12 up  4:48,  0 users,  load average: 2.41, 1.82, 1.95
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.8 us,  3.4 sy,  0.0 ni, 81.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st
+MiB Mem :   7915.1 total,    167.0 free,   3250.5 used,   4497.6 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4456.0 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1897 root      20   0  213724 207900   1164 R 100.0   2.6   0:05.51 mm_serial
+ 1408 root      20   0    7236   3364   2840 R   0.5   0.0   0:00.02 top
+    1 root      20   0   15436   8360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+
+top - 04:21:14 up  4:49,  0 users,  load average: 2.41, 1.82, 1.95
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.5 us, 15.8 sy,  0.0 ni, 69.4 id,  0.3 wa,  0.0 hi,  1.9 si,  0.0 st
+MiB Mem :   7915.1 total,     79.1 free,   3313.7 used,   4522.3 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4393.0 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 155712  11684 R  42.0   1.9   0:00.84 mm_mpi
+ 1903 root      20   0   11312   7896   6200 S  13.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S  13.0   0.1   0:00.26 ssh
+ 1902 root      20   0   11312   8112   6416 S  12.5   0.1   0:00.25 ssh
+ 1898 root      20   0  293304  26936  22584 S   4.5   0.3   0:00.09 mpirun
+    1 root      20   0   15436   8196   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.02 top
+
+top - 04:21:16 up  4:49,  0 users,  load average: 2.41, 1.82, 1.95
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.8 us, 30.0 sy,  0.0 ni, 55.9 id,  0.1 wa,  0.0 hi,  2.3 si,  0.0 st
+MiB Mem :   7915.1 total,     79.1 free,   3313.7 used,   4522.3 buff/cache
+MiB Swap:   2048.0 total,   2042.5 free,      5.5 used.   4393.0 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 155712  11684 R 103.9   1.9   0:02.98 mm_mpi
+ 1408 root      20   0    7236   3364   2840 R   2.9   0.0   0:00.08 top
+    1 root      20   0   15436   8032   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:18 up  4:49,  0 users,  load average: 2.70, 1.89, 1.97
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.9 us, 37.7 sy,  0.0 ni, 45.4 id,  0.0 wa,  0.0 hi,  1.0 si,  0.0 st
+MiB Mem :   7915.1 total,     79.3 free,   3356.7 used,   4479.1 buff/cache
+MiB Swap:   2048.0 total,   2042.0 free,      6.0 used.   4349.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 155712  11684 R 102.0   1.9   0:05.03 mm_mpi
+    1 root      20   0   15436   8032   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.08 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:20 up  4:49,  0 users,  load average: 2.70, 1.89, 1.97
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 19.0 us, 38.0 sy,  0.0 ni, 40.4 id,  1.2 wa,  0.0 hi,  1.4 si,  0.0 st
+MiB Mem :   7915.1 total,     79.3 free,   3356.7 used,   4479.1 buff/cache
+MiB Swap:   2048.0 total,   2042.0 free,      6.0 used.   4349.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 155712  11684 R 103.0   1.9   0:07.09 mm_mpi
+    1 root      20   0   15436   8032   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.08 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:22 up  4:49,  0 users,  load average: 3.36, 2.04, 2.02
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 20.7 us, 39.4 sy,  0.0 ni, 38.0 id,  0.9 wa,  0.0 hi,  1.0 si,  0.0 st
+MiB Mem :   7915.1 total,     79.0 free,   3394.9 used,   4441.2 buff/cache
+MiB Swap:   2048.0 total,   2042.0 free,      6.0 used.   4311.1 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 155712  11684 R  94.0   1.9   0:08.97 mm_mpi
+    1 root      20   0   15436   8032   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.08 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:24 up  4:49,  0 users,  load average: 3.36, 2.04, 2.02
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.5 us, 34.4 sy,  0.0 ni, 49.9 id,  2.3 wa,  0.0 hi,  2.0 si,  0.0 st
+MiB Mem :   7915.1 total,     79.0 free,   3394.9 used,   4441.2 buff/cache
+MiB Swap:   2048.0 total,   2042.0 free,      6.0 used.   4311.1 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 155712  11684 R 103.0   1.9   0:11.04 mm_mpi
+    1 root      20   0   15436   7972   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.08 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:26 up  4:49,  0 users,  load average: 3.36, 2.04, 2.02
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.3 us, 32.1 sy,  0.0 ni, 52.0 id,  1.1 wa,  0.0 hi,  1.4 si,  0.0 st
+MiB Mem :   7915.1 total,     74.6 free,   3427.2 used,   4413.2 buff/cache
+MiB Swap:   2048.0 total,   2041.5 free,      6.5 used.   4279.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 155712  11684 R 103.0   1.9   0:13.10 mm_mpi
+    1 root      20   0   15436   7612   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3796   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.08 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:28 up  4:49,  0 users,  load average: 3.73, 2.14, 2.05
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.0 us, 36.1 sy,  0.0 ni, 48.0 id,  0.8 wa,  0.0 hi,  1.0 si,  0.0 st
+MiB Mem :   7915.1 total,     74.6 free,   3427.2 used,   4413.2 buff/cache
+MiB Swap:   2048.0 total,   2041.5 free,      6.5 used.   4279.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 155712  11684 R 103.5   1.9   0:15.17 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3748   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.08 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:30 up  4:49,  0 users,  load average: 3.73, 2.14, 2.05
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 19.7 us, 38.9 sy,  0.0 ni, 39.4 id,  0.8 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,     76.3 free,   3458.4 used,   4380.4 buff/cache
+MiB Swap:   2048.0 total,   2041.0 free,      7.0 used.   4248.4 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 155712  11684 R 102.5   1.9   0:17.23 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3628   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.08 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:33 up  4:49,  0 users,  load average: 3.99, 2.22, 2.08
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 18.9 us, 51.8 sy,  0.0 ni, 26.4 id,  1.5 wa,  0.0 hi,  1.5 si,  0.0 st
+MiB Mem :   7915.1 total,     76.2 free,   3469.5 used,   4369.5 buff/cache
+MiB Swap:   2048.0 total,   2040.2 free,      7.8 used.   4237.0 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 155712  11684 R  95.0   1.9   0:19.13 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.08 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:35 up  4:49,  0 users,  load average: 3.99, 2.22, 2.08
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.9 us, 43.8 sy,  0.0 ni, 40.3 id,  1.6 wa,  0.0 hi,  1.4 si,  0.0 st
+MiB Mem :   7915.1 total,     76.2 free,   3469.5 used,   4369.5 buff/cache
+MiB Swap:   2048.0 total,   2040.2 free,      7.8 used.   4237.0 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 155712  11684 R  98.0   1.9   0:21.09 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.08 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:37 up  4:49,  0 users,  load average: 3.99, 2.22, 2.08
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.8 us, 44.5 sy,  0.0 ni, 37.8 id,  0.7 wa,  0.0 hi,  1.2 si,  0.0 st
+MiB Mem :   7915.1 total,     90.5 free,   3487.3 used,   4337.3 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4219.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 155712  11684 R  98.5   1.9   0:23.07 mm_mpi
+ 1408 root      20   0    7236   3364   2840 R   0.5   0.0   0:00.09 top
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:39 up  4:49,  0 users,  load average: 4.48, 2.35, 2.12
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 16.6 us, 37.7 sy,  0.0 ni, 44.0 id,  0.0 wa,  0.0 hi,  1.7 si,  0.0 st
+MiB Mem :   7915.1 total,     90.5 free,   3487.3 used,   4337.3 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4219.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 155712  11684 R 103.0   1.9   0:25.15 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.09 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:41 up  4:49,  0 users,  load average: 4.48, 2.35, 2.12
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 18.4 us, 36.7 sy,  0.0 ni, 44.0 id,  0.1 wa,  0.0 hi,  0.8 si,  0.0 st
+MiB Mem :   7915.1 total,     86.3 free,   3505.8 used,   4323.0 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4200.7 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 170292  11684 R 102.5   2.1   0:27.21 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.09 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:43 up  4:49,  0 users,  load average: 5.16, 2.52, 2.18
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.4 us, 31.6 sy,  0.0 ni, 56.3 id,  0.6 wa,  0.0 hi,  1.0 si,  0.0 st
+MiB Mem :   7915.1 total,     86.3 free,   3505.8 used,   4323.0 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4200.7 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 173288  11684 R 104.0   2.1   0:29.29 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.09 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:45 up  4:49,  0 users,  load average: 5.16, 2.52, 2.18
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.2 us, 30.7 sy,  0.0 ni, 56.8 id,  0.0 wa,  0.0 hi,  2.3 si,  0.0 st
+MiB Mem :   7915.1 total,     73.1 free,   3547.0 used,   4295.0 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4159.1 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 173288  11684 R 103.0   2.1   0:31.35 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.09 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:47 up  4:49,  0 users,  load average: 5.16, 2.52, 2.18
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 26.9 us, 30.5 sy,  0.0 ni, 39.2 id,  2.3 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,     73.1 free,   3547.0 used,   4295.0 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4159.1 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 177788  11684 R 103.0   2.2   0:33.41 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.09 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:49 up  4:49,  0 users,  load average: 5.31, 2.60, 2.20
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 29.5 us, 18.9 sy,  0.0 ni, 49.4 id,  1.0 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,     90.1 free,   3574.5 used,   4250.4 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4131.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 188288  11684 R 102.0   2.3   0:35.46 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.09 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:51 up  4:49,  0 users,  load average: 5.31, 2.60, 2.20
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 22.3 us, 11.2 sy,  0.0 ni, 62.1 id,  3.3 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,     90.1 free,   3574.5 used,   4250.4 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4131.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 189792  11684 R 102.0   2.3   0:37.55 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.09 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:53 up  4:49,  0 users,  load average: 5.76, 2.74, 2.25
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.8 us, 30.0 sy,  0.0 ni, 52.9 id,  0.7 wa,  0.0 hi,  1.5 si,  0.0 st
+MiB Mem :   7915.1 total,     87.5 free,   3598.6 used,   4229.0 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4107.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 190864  11684 R 104.0   2.4   0:39.63 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.09 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:55 up  4:49,  0 users,  load average: 5.76, 2.74, 2.25
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 17.1 us, 39.1 sy,  0.0 ni, 42.3 id,  0.1 wa,  0.0 hi,  1.4 si,  0.0 st
+MiB Mem :   7915.1 total,     87.5 free,   3598.6 used,   4229.0 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4107.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 190864  11684 R 102.5   2.4   0:41.69 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.09 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:57 up  4:49,  0 users,  load average: 5.76, 2.74, 2.25
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.5 us, 33.1 sy,  0.0 ni, 48.6 id,  1.2 wa,  0.0 hi,  1.6 si,  0.0 st
+MiB Mem :   7915.1 total,     82.5 free,   3626.7 used,   4205.9 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4079.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 204924  11748 R 103.0   2.5   0:43.75 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.09 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:21:59 up  4:49,  0 users,  load average: 6.02, 2.84, 2.29
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.8 us, 32.2 sy,  0.0 ni, 52.5 id,  0.7 wa,  0.0 hi,  1.7 si,  0.0 st
+MiB Mem :   7915.1 total,     82.5 free,   3626.7 used,   4205.9 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4079.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 212804  11748 R 103.5   2.6   0:45.82 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.09 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:22:01 up  4:49,  0 users,  load average: 6.02, 2.84, 2.29
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.0 us, 32.7 sy,  0.0 ni, 48.3 id,  3.9 wa,  0.0 hi,  2.1 si,  0.0 st
+MiB Mem :   7915.1 total,     77.7 free,   3655.9 used,   4181.6 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4050.7 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 215872  11748 R 102.0   2.7   0:47.89 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.09 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:22:04 up  4:49,  0 users,  load average: 6.26, 2.94, 2.32
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.6 us, 30.4 sy,  0.0 ni, 53.1 id,  1.2 wa,  0.0 hi,  1.7 si,  0.0 st
+MiB Mem :   7915.1 total,     84.2 free,   3663.2 used,   4167.7 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4043.1 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 233392  11748 R  98.0   2.9   0:49.89 mm_mpi
+ 1408 root      20   0    7236   3364   2840 R   0.5   0.0   0:00.10 top
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:22:06 up  4:49,  0 users,  load average: 6.26, 2.94, 2.32
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.2 us, 30.0 sy,  0.0 ni, 57.6 id,  0.8 wa,  0.0 hi,  2.4 si,  0.0 st
+MiB Mem :   7915.1 total,     84.2 free,   3663.2 used,   4167.7 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4043.1 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1905 root      20   0  431288 240996  11748 R 108.0   3.0   0:52.05 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.10 top
+ 1898 root      20   0  293304  26936  22584 S   0.0   0.3   0:00.09 mpirun
+ 1902 root      20   0   11312   8112   6416 S   0.0   0.1   0:00.25 ssh
+ 1903 root      20   0   11312   7896   6200 S   0.0   0.1   0:00.26 ssh
+ 1904 root      20   0   11312   7888   6192 S   0.0   0.1   0:00.26 ssh
+
+top - 04:22:08 up  4:49,  0 users,  load average: 6.26, 2.94, 2.32
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 20.6 us, 11.1 sy,  0.0 ni, 67.3 id,  0.0 wa,  0.0 hi,  0.9 si,  0.0 st
+MiB Mem :   7915.1 total,    630.2 free,   3160.1 used,   4124.8 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4546.4 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1909 root      20   0  213724 155380   1144 R  79.0   1.9   0:01.58 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.10 top
+
+top - 04:22:10 up  4:49,  0 users,  load average: 5.84, 2.91, 2.32
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 17.0 us,  6.8 sy,  0.0 ni, 73.9 id,  1.1 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,    630.2 free,   3160.1 used,   4124.8 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4546.4 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1909 root      20   0  213724 179380   1144 R 100.0   2.2   0:03.64 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.10 top
+
+top - 04:22:12 up  4:49,  0 users,  load average: 5.84, 2.91, 2.32
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 20.8 us,  7.9 sy,  0.0 ni, 69.5 id,  0.6 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    506.5 free,   3269.6 used,   4139.0 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4436.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1909 root      20   0  213724 203380   1144 R 100.0   2.5   0:05.71 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.10 top
+
+top - 04:22:14 up  4:49,  0 users,  load average: 5.37, 2.86, 2.30
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.5 us, 10.4 sy,  0.0 ni, 74.2 id,  0.1 wa,  0.0 hi,  1.8 si,  0.0 st
+MiB Mem :   7915.1 total,    506.5 free,   3269.6 used,   4139.0 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4436.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1917 root      20   0  431288 156152  12120 R  19.4   1.9   0:00.39 mm_mpi
+ 1914 root      20   0   11312   7996   6300 S  14.4   0.1   0:00.29 ssh
+ 1915 root      20   0   11312   8204   6508 S  14.4   0.1   0:00.29 ssh
+ 1916 root      20   0   11312   7968   6272 S  14.4   0.1   0:00.29 ssh
+ 1910 root      20   0  293304  27128  22776 S   3.5   0.3   0:00.07 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.10 top
+
+top - 04:22:16 up  4:50,  0 users,  load average: 5.37, 2.86, 2.30
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 24.1 us, 18.8 sy,  0.0 ni, 56.5 id,  0.0 wa,  0.0 hi,  0.6 si,  0.0 st
+MiB Mem :   7915.1 total,    130.9 free,   3610.8 used,   4173.4 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4095.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1917 root      20   0  431288 184228  12120 R 103.5   2.3   0:02.46 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3456   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3700   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.10 top
+ 1910 root      20   0  293304  27128  22776 S   0.0   0.3   0:00.07 mpirun
+ 1914 root      20   0   11312   7996   6300 S   0.0   0.1   0:00.29 ssh
+ 1915 root      20   0   11312   8204   6508 S   0.0   0.1   0:00.29 ssh
+ 1916 root      20   0   11312   7968   6272 S   0.0   0.1   0:00.29 ssh
+
+top - 04:22:18 up  4:50,  0 users,  load average: 5.37, 2.86, 2.30
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 20.8 us, 21.1 sy,  0.0 ni, 54.5 id,  2.8 wa,  0.0 hi,  0.7 si,  0.0 st
+MiB Mem :   7915.1 total,    130.9 free,   3610.8 used,   4173.4 buff/cache
+MiB Swap:   2048.0 total,   2039.7 free,      8.3 used.   4095.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1917 root      20   0  431288 235404  12120 R 103.5   2.9   0:04.53 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3376   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3688   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.10 top
+ 1910 root      20   0  293304  27128  22776 S   0.0   0.3   0:00.07 mpirun
+ 1914 root      20   0   11312   7996   6300 S   0.0   0.1   0:00.29 ssh
+ 1915 root      20   0   11312   8204   6508 S   0.0   0.1   0:00.29 ssh
+ 1916 root      20   0   11312   7968   6272 S   0.0   0.1   0:00.29 ssh
+
+top - 04:22:20 up  4:50,  0 users,  load average: 6.38, 3.11, 2.39
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 17.0 us, 47.0 sy,  0.0 ni, 34.2 id,  1.0 wa,  0.0 hi,  0.9 si,  0.0 st
+MiB Mem :   7915.1 total,     77.6 free,   3687.3 used,   4150.2 buff/cache
+MiB Swap:   2048.0 total,   2039.4 free,      8.6 used.   4019.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1917 root      20   0  431288 237652  12120 R  98.0   2.9   0:06.50 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3376   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3688   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.10 top
+ 1910 root      20   0  293304  27128  22776 S   0.0   0.3   0:00.07 mpirun
+ 1914 root      20   0   11312   7996   6300 S   0.0   0.1   0:00.29 ssh
+ 1915 root      20   0   11312   8204   6508 S   0.0   0.1   0:00.29 ssh
+ 1916 root      20   0   11312   7968   6272 S   0.0   0.1   0:00.29 ssh
+
+top - 04:22:22 up  4:50,  0 users,  load average: 6.38, 3.11, 2.39
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.2 us, 37.7 sy,  0.0 ni, 44.7 id,  2.4 wa,  0.0 hi,  2.9 si,  0.0 st
+MiB Mem :   7915.1 total,     77.6 free,   3687.3 used,   4150.2 buff/cache
+MiB Swap:   2048.0 total,   2039.4 free,      8.6 used.   4019.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1917 root      20   0  431288 239372  12120 R 106.5   3.0   0:08.63 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3376   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3688   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.10 top
+ 1910 root      20   0  293304  27128  22776 S   0.0   0.3   0:00.07 mpirun
+ 1914 root      20   0   11312   7996   6300 S   0.0   0.1   0:00.29 ssh
+ 1915 root      20   0   11312   8204   6508 S   0.0   0.1   0:00.29 ssh
+ 1916 root      20   0   11312   7968   6272 S   0.0   0.1   0:00.29 ssh
+
+top - 04:22:24 up  4:50,  0 users,  load average: 5.95, 3.08, 2.38
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 16.6 us,  7.1 sy,  0.0 ni, 74.9 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    541.9 free,   3263.1 used,   4110.1 buff/cache
+MiB Swap:   2048.0 total,   2039.4 free,      8.6 used.   4443.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1920 root      20   0  213724 161376   1144 R  91.5   2.0   0:01.83 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3376   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3688   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.10 top
+
+top - 04:22:26 up  4:50,  0 users,  load average: 5.95, 3.08, 2.38
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.4 us,  2.9 sy,  0.0 ni, 82.7 id,  0.0 wa,  0.0 hi,  1.0 si,  0.0 st
+MiB Mem :   7915.1 total,    541.9 free,   3263.1 used,   4110.1 buff/cache
+MiB Swap:   2048.0 total,   2039.4 free,      8.6 used.   4443.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1920 root      20   0  213724 185376   1144 R 100.0   2.3   0:03.90 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3376   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3688   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.10 top
+
+top - 04:22:28 up  4:50,  0 users,  load average: 5.95, 3.08, 2.38
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 21.9 us,  8.3 sy,  0.0 ni, 68.0 id,  0.8 wa,  0.0 hi,  1.0 si,  0.0 st
+MiB Mem :   7915.1 total,    494.6 free,   3310.1 used,   4110.4 buff/cache
+MiB Swap:   2048.0 total,   2039.4 free,      8.6 used.   4396.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1920 root      20   0  213724 209376   1144 R 100.0   2.6   0:05.98 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3376   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3688   3232 S   0.0   0.0   0:00.04 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.10 top
+
+top - 04:22:30 up  4:50,  0 users,  load average: 5.79, 3.10, 2.39
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 16.2 us, 21.4 sy,  0.0 ni, 61.1 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    494.6 free,   3310.1 used,   4110.4 buff/cache
+MiB Swap:   2048.0 total,   2039.4 free,      8.6 used.   4396.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1928 root      20   0  431288 162484  11924 R  39.8   2.0   0:00.80 mm_mpi
+ 1925 root      20   0   11312   8040   6344 S  14.4   0.1   0:00.29 ssh
+ 1926 root      20   0   11312   8000   6304 S  14.4   0.1   0:00.29 ssh
+ 1927 root      20   0   11312   7988   6296 S  14.4   0.1   0:00.29 ssh
+ 1921 root      20   0  293304  27024  22672 S   4.5   0.3   0:00.09 mpirun
+ 1404 root      20   0    4496   3688   3232 S   0.5   0.0   0:00.05 run_experiments
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3376   3204 S   0.0   0.0   0:00.72 bash
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.10 top
+
+top - 04:22:32 up  4:50,  0 users,  load average: 5.79, 3.10, 2.39
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.9 us, 34.3 sy,  0.0 ni, 50.7 id,  0.1 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,    181.6 free,   3590.5 used,   4143.0 buff/cache
+MiB Swap:   2048.0 total,   2039.4 free,      8.6 used.   4115.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1928 root      20   0  431288 173532  11924 R 106.5   2.1   0:02.93 mm_mpi
+ 1408 root      20   0    7236   3364   2840 R   0.5   0.0   0:00.11 top
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3376   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3688   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1921 root      20   0  293304  27024  22672 S   0.0   0.3   0:00.09 mpirun
+ 1925 root      20   0   11312   8040   6344 S   0.0   0.1   0:00.29 ssh
+ 1926 root      20   0   11312   8000   6304 S   0.0   0.1   0:00.29 ssh
+ 1927 root      20   0   11312   7988   6296 S   0.0   0.1   0:00.29 ssh
+
+top - 04:22:35 up  4:50,  0 users,  load average: 5.73, 3.13, 2.40
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 27.9 us, 10.7 sy,  0.0 ni, 59.1 id,  0.4 wa,  0.0 hi,  1.9 si,  0.0 st
+MiB Mem :   7915.1 total,    123.9 free,   3648.2 used,   4143.0 buff/cache
+MiB Swap:   2048.0 total,   2039.4 free,      8.6 used.   4058.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1928 root      20   0  431288 191108  11924 R 103.5   2.4   0:05.00 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3376   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3688   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.11 top
+ 1921 root      20   0  293304  27024  22672 S   0.0   0.3   0:00.09 mpirun
+ 1925 root      20   0   11312   8040   6344 S   0.0   0.1   0:00.29 ssh
+ 1926 root      20   0   11312   8000   6304 S   0.0   0.1   0:00.29 ssh
+ 1927 root      20   0   11312   7988   6296 S   0.0   0.1   0:00.29 ssh
+
+top - 04:22:37 up  4:50,  0 users,  load average: 5.73, 3.13, 2.40
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 17.1 us, 29.5 sy,  0.0 ni, 51.7 id,  0.5 wa,  0.0 hi,  1.2 si,  0.0 st
+MiB Mem :   7915.1 total,    123.9 free,   3648.2 used,   4143.0 buff/cache
+MiB Swap:   2048.0 total,   2039.4 free,      8.6 used.   4058.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1928 root      20   0  431288 240560  11988 R 101.5   3.0   0:07.03 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3376   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3496   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.11 top
+ 1921 root      20   0  293304  27024  22672 S   0.0   0.3   0:00.09 mpirun
+ 1925 root      20   0   11312   8040   6344 S   0.0   0.1   0:00.29 ssh
+ 1926 root      20   0   11312   8000   6304 S   0.0   0.1   0:00.29 ssh
+ 1927 root      20   0   11312   7988   6296 S   0.0   0.1   0:00.29 ssh
+
+top - 04:22:39 up  4:50,  0 users,  load average: 5.73, 3.13, 2.40
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.8 us,  7.8 sy,  0.0 ni, 76.3 id,  0.0 wa,  0.0 hi,  1.0 si,  0.0 st
+MiB Mem :   7915.1 total,    523.9 free,   3293.4 used,   4097.9 buff/cache
+MiB Swap:   2048.0 total,   2038.7 free,      9.3 used.   4413.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1931 root      20   0  213724 158420   1184 R  82.6   2.0   0:01.66 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3376   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3496   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.11 top
+
+top - 04:22:41 up  4:50,  0 users,  load average: 5.35, 3.09, 2.40
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.2 us,  2.4 sy,  0.0 ni, 83.5 id,  0.2 wa,  0.0 hi,  0.6 si,  0.0 st
+MiB Mem :   7915.1 total,    523.9 free,   3293.4 used,   4097.9 buff/cache
+MiB Swap:   2048.0 total,   2038.7 free,      9.3 used.   4413.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1931 root      20   0  213724 183920   1184 R 100.0   2.3   0:03.73 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3376   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3496   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.11 top
+
+top - 04:22:43 up  4:50,  0 users,  load average: 5.35, 3.09, 2.40
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.0 us,  2.6 sy,  0.0 ni, 83.4 id,  0.0 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,    470.2 free,   3347.1 used,   4097.9 buff/cache
+MiB Swap:   2048.0 total,   2038.7 free,      9.3 used.   4359.5 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1931 root      20   0  213724 209420   1184 R 100.0   2.6   0:05.79 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3376   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3496   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.11 top
+
+top - 04:22:45 up  4:50,  0 users,  load average: 5.80, 3.22, 2.44
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.7 us, 16.1 sy,  0.0 ni, 71.2 id,  0.2 wa,  0.0 hi,  1.7 si,  0.0 st
+MiB Mem :   7915.1 total,    470.2 free,   3347.1 used,   4097.9 buff/cache
+MiB Swap:   2048.0 total,   2038.7 free,      9.3 used.   4359.5 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1939 root      20   0  431288 173400  11792 R  48.0   2.1   0:00.96 mm_mpi
+ 1938 root      20   0   11312   7892   6196 S  14.0   0.1   0:00.28 ssh
+ 1936 root      20   0   11312   8188   6492 S  13.5   0.1   0:00.27 ssh
+ 1937 root      20   0   11312   8052   6360 S  13.5   0.1   0:00.27 ssh
+ 1932 root      20   0  293304  26984  22628 S   3.5   0.3   0:00.07 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3376   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3496   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3364   2840 R   0.0   0.0   0:00.11 top
+
+top - 04:22:47 up  4:50,  0 users,  load average: 5.80, 3.22, 2.44
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 30.7 us, 11.4 sy,  0.0 ni, 56.2 id,  0.2 wa,  0.0 hi,  1.6 si,  0.0 st
+MiB Mem :   7915.1 total,     80.4 free,   3715.3 used,   4119.3 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   3991.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1939 root      20   0  431288 234440  11856 R 103.0   2.9   0:03.02 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.11 top
+ 1932 root      20   0  293304  26984  22628 S   0.0   0.3   0:00.07 mpirun
+ 1936 root      20   0   11312   8188   6492 S   0.0   0.1   0:00.27 ssh
+ 1937 root      20   0   11312   8052   6360 S   0.0   0.1   0:00.27 ssh
+ 1938 root      20   0   11312   7892   6196 S   0.0   0.1   0:00.28 ssh
+
+top - 04:22:49 up  4:50,  0 users,  load average: 5.80, 3.22, 2.44
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.6 us, 13.9 sy,  0.0 ni, 73.3 id,  0.1 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,     80.4 free,   3715.3 used,   4119.3 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   3991.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1942 root      20   0  213724 149320   1084 R  54.5   1.8   0:01.09 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.11 top
+
+top - 04:22:51 up  4:50,  0 users,  load average: 5.42, 3.19, 2.43
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.1 us,  3.4 sy,  0.0 ni, 81.8 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st
+MiB Mem :   7915.1 total,    509.7 free,   3320.1 used,   4085.3 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4386.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1942 root      20   0  213724 174820   1084 R 100.0   2.2   0:03.16 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.11 top
+
+top - 04:22:53 up  4:50,  0 users,  load average: 5.42, 3.19, 2.43
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.6 us,  2.6 sy,  0.0 ni, 80.8 id,  0.0 wa,  0.0 hi,  0.9 si,  0.0 st
+MiB Mem :   7915.1 total,    509.7 free,   3320.1 used,   4085.3 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4386.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1942 root      20   0  213724 200320   1084 R 100.0   2.5   0:05.22 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.11 top
+
+top - 04:22:55 up  4:50,  0 users,  load average: 5.23, 3.18, 2.44
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.2 us,  8.9 sy,  0.0 ni, 75.3 id,  0.1 wa,  0.0 hi,  1.5 si,  0.0 st
+MiB Mem :   7915.1 total,    518.6 free,   3279.4 used,   4117.0 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4427.5 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1947 root      20   0   11312   8064   6368 S  14.0   0.1   0:00.28 ssh
+ 1948 root      20   0   11312   8096   6404 S  13.0   0.1   0:00.26 ssh
+ 1949 root      20   0   11312   7960   6264 S  13.0   0.1   0:00.26 ssh
+ 1950 root      20   0  431140  78340  11672 R   8.0   1.0   0:00.16 mm_mpi
+ 1943 root      20   0  293304  27040  22684 S   5.5   0.3   0:00.11 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.11 top
+
+top - 04:22:57 up  4:50,  0 users,  load average: 5.23, 3.18, 2.44
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 30.1 us, 11.3 sy,  0.0 ni, 57.1 id,  0.0 wa,  0.0 hi,  1.4 si,  0.0 st
+MiB Mem :   7915.1 total,    518.6 free,   3279.4 used,   4117.0 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4427.5 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1950 root      20   0  431288 190936  11756 R 103.5   2.4   0:02.23 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.11 top
+ 1943 root      20   0  293304  27040  22684 S   0.0   0.3   0:00.11 mpirun
+ 1947 root      20   0   11312   8064   6368 S   0.0   0.1   0:00.28 ssh
+ 1948 root      20   0   11312   8096   6404 S   0.0   0.1   0:00.26 ssh
+ 1949 root      20   0   11312   7960   6264 S   0.0   0.1   0:00.26 ssh
+
+top - 04:22:59 up  4:50,  0 users,  load average: 5.23, 3.18, 2.44
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.9 us, 27.6 sy,  0.0 ni, 58.5 id,  0.8 wa,  0.0 hi,  2.2 si,  0.0 st
+MiB Mem :   7915.1 total,     88.8 free,   3739.6 used,   4086.6 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   3966.7 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1950 root      20   0  431288 233860  11756 R 103.0   2.9   0:04.29 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.11 top
+ 1943 root      20   0  293304  27040  22684 S   0.0   0.3   0:00.11 mpirun
+ 1947 root      20   0   11312   8064   6368 S   0.0   0.1   0:00.28 ssh
+ 1948 root      20   0   11312   8096   6404 S   0.0   0.1   0:00.26 ssh
+ 1949 root      20   0   11312   7960   6264 S   0.0   0.1   0:00.26 ssh
+
+top - 04:23:01 up  4:50,  0 users,  load average: 5.69, 3.31, 2.48
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 16.4 us, 38.6 sy,  0.0 ni, 44.2 id,  0.1 wa,  0.0 hi,  0.7 si,  0.0 st
+MiB Mem :   7915.1 total,     88.8 free,   3739.6 used,   4086.6 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   3966.7 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1950 root      20   0  431288 237180  11756 R 100.5   2.9   0:06.31 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.11 top
+ 1943 root      20   0  293304  27040  22684 S   0.0   0.3   0:00.11 mpirun
+ 1947 root      20   0   11312   8064   6368 S   0.0   0.1   0:00.28 ssh
+ 1948 root      20   0   11312   8096   6404 S   0.0   0.1   0:00.26 ssh
+ 1949 root      20   0   11312   7960   6264 S   0.0   0.1   0:00.26 ssh
+
+top - 04:23:03 up  4:50,  0 users,  load average: 5.69, 3.31, 2.48
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.8 us,  8.2 sy,  0.0 ni, 78.0 id,  0.1 wa,  0.0 hi,  0.8 si,  0.0 st
+MiB Mem :   7915.1 total,    539.2 free,   3331.5 used,   4044.3 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4374.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1953 root      20   0  213724 158320   1084 R  76.0   2.0   0:01.52 mm_serial
+ 1408 root      20   0    7236   3196   2840 R   0.5   0.0   0:00.12 top
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+
+top - 04:23:06 up  4:50,  0 users,  load average: 5.31, 3.27, 2.48
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.0 us,  2.9 sy,  0.0 ni, 81.8 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    505.7 free,   3365.1 used,   4044.3 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4341.4 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1953 root      20   0  213724 182320   1084 R 100.0   2.2   0:03.59 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.12 top
+
+top - 04:23:08 up  4:50,  0 users,  load average: 5.31, 3.27, 2.48
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.1 us,  2.0 sy,  0.0 ni, 84.5 id,  0.3 wa,  0.0 hi,  1.2 si,  0.0 st
+MiB Mem :   7915.1 total,    505.7 free,   3365.1 used,   4044.3 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4341.4 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1953 root      20   0  213724 207820   1084 R 100.0   2.6   0:05.65 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.12 top
+
+top - 04:23:10 up  4:50,  0 users,  load average: 5.31, 3.27, 2.48
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.7 us, 14.8 sy,  0.0 ni, 68.8 id,  0.2 wa,  0.0 hi,  1.5 si,  0.0 st
+MiB Mem :   7915.1 total,    200.4 free,   3638.4 used,   4076.3 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4067.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1961 root      20   0  431288 176656  12048 R  47.0   2.2   0:00.94 mm_mpi
+ 1958 root      20   0   11312   8188   6496 S  13.0   0.1   0:00.26 ssh
+ 1959 root      20   0   11312   7900   6204 S  13.0   0.1   0:00.26 ssh
+ 1960 root      20   0   11312   8128   6436 S  13.0   0.1   0:00.26 ssh
+ 1954 root      20   0  293304  27032  22676 S   3.5   0.3   0:00.07 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.12 top
+
+top - 04:23:12 up  4:50,  0 users,  load average: 5.21, 3.29, 2.48
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 33.2 us,  8.0 sy,  0.0 ni, 57.5 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    200.4 free,   3638.4 used,   4076.3 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4067.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1964 root      20   0  213724 146420   1188 R  31.8   1.8   0:00.64 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.12 top
+
+top - 04:23:14 up  4:50,  0 users,  load average: 5.21, 3.29, 2.48
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.1 us,  1.7 sy,  0.0 ni, 86.5 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st
+MiB Mem :   7915.1 total,    563.5 free,   3307.2 used,   4044.4 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4399.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1964 root      20   0  213724 171920   1188 R 100.0   2.1   0:02.71 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.12 top
+
+top - 04:23:16 up  4:50,  0 users,  load average: 5.43, 3.36, 2.51
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.4 us,  2.8 sy,  0.0 ni, 82.2 id,  0.3 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    563.5 free,   3307.2 used,   4044.4 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4399.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1964 root      20   0  213724 197420   1188 R 100.0   2.4   0:04.77 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.12 top
+
+top - 04:23:18 up  4:51,  0 users,  load average: 5.43, 3.36, 2.51
+Tasks:   9 total,   1 running,   8 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.8 us,  9.1 sy,  0.0 ni, 75.7 id,  1.0 wa,  0.0 hi,  1.4 si,  0.0 st
+MiB Mem :   7915.1 total,    704.4 free,   3134.3 used,   4076.3 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4571.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1971 root      20   0   11312   8192   6496 S  15.5   0.1   0:00.31 ssh
+ 1969 root      20   0   11312   8088   6396 S  15.0   0.1   0:00.30 ssh
+ 1970 root      20   0   11312   8036   6344 S  15.0   0.1   0:00.30 ssh
+ 1965 root      20   0  293304  27004  22648 S   6.5   0.3   0:00.13 mpirun
+ 1972 root      20   0  184668  14188  11120 S   1.0   0.2   0:00.02 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.12 top
+
+top - 04:23:20 up  4:51,  0 users,  load average: 5.43, 3.36, 2.51
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 39.3 us, 18.2 sy,  0.0 ni, 38.6 id,  2.5 wa,  0.0 hi,  1.4 si,  0.0 st
+MiB Mem :   7915.1 total,    704.4 free,   3134.3 used,   4076.3 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4571.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1972 root      20   0  431288 189904  11800 R  95.5   2.3   0:01.93 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.12 top
+ 1965 root      20   0  293304  27004  22648 S   0.0   0.3   0:00.13 mpirun
+ 1969 root      20   0   11312   8088   6396 S   0.0   0.1   0:00.30 ssh
+ 1970 root      20   0   11312   8036   6344 S   0.0   0.1   0:00.30 ssh
+ 1971 root      20   0   11312   8192   6496 S   0.0   0.1   0:00.31 ssh
+
+top - 04:23:22 up  4:51,  0 users,  load average: 5.08, 3.32, 2.51
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 17.0 us,  5.7 sy,  0.0 ni, 75.7 id,  0.3 wa,  0.0 hi,  1.2 si,  0.0 st
+MiB Mem :   7915.1 total,    569.5 free,   3299.1 used,   4046.4 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4407.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1975 root      20   0  213724 158392   1160 R  86.1   2.0   0:01.73 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.12 top
+
+top - 04:23:24 up  4:51,  0 users,  load average: 5.08, 3.32, 2.51
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.0 us,  1.3 sy,  0.0 ni, 85.8 id,  0.0 wa,  0.0 hi,  0.9 si,  0.0 st
+MiB Mem :   7915.1 total,    569.5 free,   3299.1 used,   4046.4 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4407.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1975 root      20   0  213724 182392   1160 R 100.0   2.3   0:03.80 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.12 top
+
+top - 04:23:26 up  4:51,  0 users,  load average: 4.75, 3.29, 2.50
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 17.4 us,  3.1 sy,  0.0 ni, 77.3 id,  0.5 wa,  0.0 hi,  1.8 si,  0.0 st
+MiB Mem :   7915.1 total,    512.0 free,   3356.6 used,   4046.4 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4349.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1975 root      20   0  213724 206392   1160 R 100.0   2.5   0:05.86 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.12 top
+
+top - 04:23:28 up  4:51,  0 users,  load average: 4.75, 3.29, 2.50
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.3 us, 12.7 sy,  0.0 ni, 69.7 id,  4.0 wa,  0.0 hi,  1.4 si,  0.0 st
+MiB Mem :   7915.1 total,    512.0 free,   3356.6 used,   4046.4 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4349.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1983 root      20   0  431288 176728  12120 R  34.0   2.2   0:00.68 mm_mpi
+ 1982 root      20   0   11312   7908   6212 S  14.0   0.1   0:00.28 ssh
+ 1980 root      20   0   11312   7948   6252 S  13.5   0.1   0:00.27 ssh
+ 1981 root      20   0   11312   8096   6400 S  13.5   0.1   0:00.27 ssh
+ 1976 root      20   0  293304  27024  22672 S   4.0   0.3   0:00.08 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.12 top
+
+top - 04:23:30 up  4:51,  0 users,  load average: 4.75, 3.29, 2.50
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 41.6 us, 16.1 sy,  0.0 ni, 40.0 id,  0.8 wa,  0.0 hi,  1.5 si,  0.0 st
+MiB Mem :   7915.1 total,    576.9 free,   3290.9 used,   4047.3 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4415.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1986 root      20   0  213724 143400   1168 R  24.0   1.8   0:00.48 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.12 top
+
+top - 04:23:32 up  4:51,  0 users,  load average: 4.77, 3.31, 2.51
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 16.8 us,  4.5 sy,  0.0 ni, 77.1 id,  0.0 wa,  0.0 hi,  1.7 si,  0.0 st
+MiB Mem :   7915.1 total,    576.9 free,   3290.9 used,   4047.3 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4415.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1986 root      20   0  213724 168900   1168 R 100.0   2.1   0:02.55 mm_serial
+ 1408 root      20   0    7236   3196   2840 R   0.5   0.0   0:00.13 top
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+
+top - 04:23:34 up  4:51,  0 users,  load average: 4.77, 3.31, 2.51
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.8 us,  1.5 sy,  0.0 ni, 85.9 id,  0.2 wa,  0.0 hi,  0.7 si,  0.0 st
+MiB Mem :   7915.1 total,    516.4 free,   3351.4 used,   4047.3 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4355.1 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1986 root      20   0  213724 194400   1168 R 100.0   2.4   0:04.62 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.13 top
+
+top - 04:23:37 up  4:51,  0 users,  load average: 4.79, 3.34, 2.53
+Tasks:   8 total,   2 running,   6 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.7 us,  6.7 sy,  0.0 ni, 77.6 id,  0.0 wa,  0.0 hi,  2.0 si,  0.0 st
+MiB Mem :   7915.1 total,    686.2 free,   3181.6 used,   4047.3 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4524.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1992 root      20   0   11312   8060   6388 R  14.0   0.1   0:00.28 ssh
+ 1991 root      20   0   11312   7992   6296 S  13.5   0.1   0:00.27 ssh
+ 1993 root      20   0   11312   8124   6428 S  13.5   0.1   0:00.27 ssh
+ 1987 root      20   0  153892  17476  13536 S   2.5   0.2   0:00.05 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.13 top
+
+top - 04:23:39 up  4:51,  0 users,  load average: 4.79, 3.34, 2.53
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 26.1 us,  9.0 sy,  0.0 ni, 62.6 id,  0.9 wa,  0.0 hi,  1.5 si,  0.0 st
+MiB Mem :   7915.1 total,    686.2 free,   3181.6 used,   4047.3 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4524.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1994 root      20   0  431288 190096  11992 R  88.5   2.3   0:01.77 mm_mpi
+ 1987 root      20   0  293304  27032  22676 S   1.5   0.3   0:00.08 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.13 top
+ 1991 root      20   0   11312   7992   6296 S   0.0   0.1   0:00.27 ssh
+ 1992 root      20   0   11312   8080   6388 S   0.0   0.1   0:00.28 ssh
+ 1993 root      20   0   11312   8124   6428 S   0.0   0.1   0:00.27 ssh
+
+top - 04:23:41 up  4:51,  0 users,  load average: 4.79, 3.34, 2.53
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 20.7 us, 10.3 sy,  0.0 ni, 67.5 id,  0.1 wa,  0.0 hi,  1.4 si,  0.0 st
+MiB Mem :   7915.1 total,    596.3 free,   3271.9 used,   4046.9 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4434.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1997 root      20   0  213724 158316   1084 R  86.6   2.0   0:01.74 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.13 top
+
+top - 04:23:43 up  4:51,  0 users,  load average: 4.48, 3.30, 2.52
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.8 us,  3.0 sy,  0.0 ni, 82.2 id,  0.0 wa,  0.0 hi,  1.0 si,  0.0 st
+MiB Mem :   7915.1 total,    596.3 free,   3271.9 used,   4046.9 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4434.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1997 root      20   0  213724 183816   1084 R 100.0   2.3   0:03.81 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.13 top
+
+top - 04:23:45 up  4:51,  0 users,  load average: 4.48, 3.30, 2.52
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 24.0 us,  4.4 sy,  0.0 ni, 70.5 id,  0.0 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,    517.8 free,   3350.4 used,   4046.9 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4356.1 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1997 root      20   0  213724 207816   1084 R 100.0   2.6   0:05.88 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.13 top
+
+top - 04:23:47 up  4:51,  0 users,  load average: 4.45, 3.32, 2.53
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 16.2 us, 12.5 sy,  0.0 ni, 69.9 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    517.8 free,   3350.4 used,   4046.9 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4356.1 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2005 root      20   0  431288 179404  11800 R  44.5   2.2   0:00.89 mm_mpi
+ 2002 root      20   0   11312   8116   6420 S  14.5   0.1   0:00.29 ssh
+ 2004 root      20   0   11312   8188   6496 S  14.5   0.1   0:00.29 ssh
+ 2003 root      20   0   11312   7916   6220 S  14.0   0.1   0:00.28 ssh
+ 1998 root      20   0  293304  27072  22716 S   3.5   0.3   0:00.07 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.13 top
+
+top - 04:23:49 up  4:51,  0 users,  load average: 4.45, 3.32, 2.53
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 22.9 us,  3.6 sy,  0.0 ni, 72.5 id,  0.0 wa,  0.0 hi,  1.0 si,  0.0 st
+MiB Mem :   7915.1 total,    566.4 free,   3302.5 used,   4046.2 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4404.0 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2008 root      20   0  213724 150904   1172 R  46.0   1.9   0:00.92 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.13 top
+
+top - 04:23:51 up  4:51,  0 users,  load average: 4.45, 3.32, 2.53
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.5 us,  3.5 sy,  0.0 ni, 80.7 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st
+MiB Mem :   7915.1 total,    566.4 free,   3302.5 used,   4046.2 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4404.0 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2008 root      20   0  213724 174904   1172 R 100.0   2.2   0:02.99 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.13 top
+
+top - 04:23:53 up  4:51,  0 users,  load average: 4.17, 3.28, 2.52
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 16.7 us,  3.1 sy,  0.0 ni, 79.7 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :   7915.1 total,    515.0 free,   3353.9 used,   4046.2 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4352.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2008 root      20   0  213724 198904   1172 R 100.0   2.5   0:05.07 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.13 top
+
+top - 04:23:55 up  4:51,  0 users,  load average: 4.17, 3.28, 2.52
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.0 us,  7.6 sy,  0.0 ni, 78.6 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st
+MiB Mem :   7915.1 total,    515.0 free,   3353.9 used,   4046.2 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4352.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2014 root      20   0   11312   8188   6496 S  14.0   0.1   0:00.28 ssh
+ 2013 root      20   0   11312   7784   6092 S  13.5   0.1   0:00.27 ssh
+ 2015 root      20   0   11312   8016   6320 S  13.0   0.1   0:00.26 ssh
+ 2016 root      20   0  431140  80176  11892 R   8.0   1.0   0:00.16 mm_mpi
+ 2009 root      20   0  293304  26932  22576 S   4.0   0.3   0:00.08 mpirun
+ 1408 root      20   0    7236   3196   2840 R   0.5   0.0   0:00.14 top
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3400   3232 S   0.0   0.0   0:00.05 run_experiments
+
+top - 04:23:57 up  4:51,  0 users,  load average: 4.16, 3.29, 2.53
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 32.5 us,  9.8 sy,  0.0 ni, 56.2 id,  0.0 wa,  0.0 hi,  1.4 si,  0.0 st
+MiB Mem :   7915.1 total,    639.4 free,   3229.1 used,   4046.6 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4477.4 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2019 root      20   0  242788  61460   1108 R   7.0   0.8   0:00.14 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.14 top
+
+top - 04:23:59 up  4:51,  0 users,  load average: 4.16, 3.29, 2.53
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.8 us,  1.9 sy,  0.0 ni, 86.8 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :   7915.1 total,    639.4 free,   3229.1 used,   4046.6 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4477.4 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2019 root      20   0  242788 185280   1172 R 100.0   2.3   0:02.21 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.14 top
+
+top - 04:24:01 up  4:51,  0 users,  load average: 4.16, 3.29, 2.53
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.1 us,  3.8 sy,  0.0 ni, 80.0 id,  0.0 wa,  0.0 hi,  1.0 si,  0.0 st
+MiB Mem :   7915.1 total,    494.3 free,   3374.0 used,   4046.8 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4332.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2019 root      20   0  242788 209280   1172 R 100.0   2.6   0:04.28 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.14 top
+
+top - 04:24:03 up  4:51,  0 users,  load average: 3.90, 3.25, 2.52
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.3 us,  2.3 sy,  0.0 ni, 83.6 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st
+MiB Mem :   7915.1 total,    494.3 free,   3374.0 used,   4046.8 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4332.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2019 root      20   0  242788 233280   1172 R 100.0   2.9   0:06.34 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.05 run_experiments
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.14 top
+
+top - 04:24:05 up  4:51,  0 users,  load average: 3.90, 3.25, 2.52
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.9 us, 12.1 sy,  0.0 ni, 73.1 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st
+MiB Mem :   7915.1 total,    317.4 free,   3518.9 used,   4078.8 buff/cache
+MiB Swap:   2048.0 total,   2038.2 free,      9.8 used.   4187.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2027 root      20   0  465200 175188  11780 R  23.0   2.2   0:00.46 mm_mpi
+ 2025 root      20   0   11312   7980   6284 S  13.5   0.1   0:00.27 ssh
+ 2026 root      20   0   11312   8084   6388 S  13.5   0.1   0:00.27 ssh
+ 2024 root      20   0   11312   7880   6188 S  13.0   0.1   0:00.26 ssh
+ 2020 root      20   0  293304  27028  22672 S   3.0   0.3   0:00.06 mpirun
+ 1404 root      20   0    4496   3408   3232 S   0.5   0.0   0:00.06 run_experiments
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1408 root      20   0    7236   3196   2840 R   0.0   0.0   0:00.14 top
+
+top - 04:24:08 up  4:51,  0 users,  load average: 3.91, 3.26, 2.53
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 28.2 us,  6.5 sy,  0.0 ni, 63.4 id,  0.2 wa,  0.0 hi,  1.7 si,  0.0 st
+MiB Mem :   7915.1 total,     78.7 free,   3772.2 used,   4064.1 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   3934.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2027 root      20   0  465200 212792  11780 R 103.5   2.6   0:02.53 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.14 top
+ 2020 root      20   0  293304  27028  22672 S   0.0   0.3   0:00.06 mpirun
+ 2024 root      20   0   11312   7880   6188 S   0.0   0.1   0:00.26 ssh
+ 2025 root      20   0   11312   7980   6284 S   0.0   0.1   0:00.27 ssh
+ 2026 root      20   0   11312   8084   6388 S   0.0   0.1   0:00.27 ssh
+
+top - 04:24:10 up  4:51,  0 users,  load average: 3.91, 3.26, 2.53
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.3 us, 26.9 sy,  0.0 ni, 54.8 id,  1.5 wa,  0.0 hi,  1.4 si,  0.0 st
+MiB Mem :   7915.1 total,     78.7 free,   3772.2 used,   4064.1 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   3934.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2027 root      20   0  465200 220472  11844 R 103.0   2.7   0:04.60 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.14 top
+ 2020 root      20   0  293304  27028  22672 S   0.0   0.3   0:00.06 mpirun
+ 2024 root      20   0   11312   7880   6188 S   0.0   0.1   0:00.26 ssh
+ 2025 root      20   0   11312   7980   6284 S   0.0   0.1   0:00.27 ssh
+ 2026 root      20   0   11312   8084   6388 S   0.0   0.1   0:00.27 ssh
+
+top - 04:24:12 up  4:51,  0 users,  load average: 3.91, 3.26, 2.53
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.9 us, 29.6 sy,  0.0 ni, 57.1 id,  0.0 wa,  0.0 hi,  1.4 si,  0.0 st
+MiB Mem :   7915.1 total,     87.1 free,   3818.2 used,   4009.9 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   3888.1 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2027 root      20   0  465200 248572  11844 R 102.0   3.1   0:06.64 mm_mpi
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.14 top
+ 2020 root      20   0  293304  27028  22672 S   0.0   0.3   0:00.06 mpirun
+ 2024 root      20   0   11312   7880   6188 S   0.0   0.1   0:00.26 ssh
+ 2025 root      20   0   11312   7980   6284 S   0.0   0.1   0:00.27 ssh
+ 2026 root      20   0   11312   8084   6388 S   0.0   0.1   0:00.27 ssh
+
+top - 04:24:14 up  4:51,  0 users,  load average: 3.68, 3.23, 2.52
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.0 us, 11.0 sy,  0.0 ni, 75.3 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st
+MiB Mem :   7915.1 total,     87.1 free,   3818.2 used,   4009.9 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   3888.1 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2031 root      20   0  242788 174108   1200 R  69.0   2.1   0:01.38 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.14 top
+
+top - 04:24:16 up  4:51,  0 users,  load average: 3.68, 3.23, 2.52
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 20.0 us,  4.8 sy,  0.0 ni, 74.4 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st
+MiB Mem :   7915.1 total,    612.5 free,   3325.0 used,   3977.6 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4381.5 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2031 root      20   0  242788 196508   1200 R 100.0   2.4   0:03.45 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.14 top
+
+top - 04:24:18 up  4:51,  0 users,  load average: 3.46, 3.19, 2.51
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.4 us,  2.0 sy,  0.0 ni, 85.7 id,  0.0 wa,  0.0 hi,  0.9 si,  0.0 st
+MiB Mem :   7915.1 total,    612.5 free,   3325.0 used,   3977.6 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4381.5 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2031 root      20   0  242788 222108   1200 R 100.0   2.7   0:05.52 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.14 top
+
+top - 04:24:20 up  4:52,  0 users,  load average: 3.46, 3.19, 2.51
+Tasks:   8 total,   3 running,   5 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.2 us,  4.1 sy,  0.0 ni, 82.9 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st
+MiB Mem :   7915.1 total,    792.1 free,   3145.4 used,   3977.6 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4561.1 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2037 root      20   0   11052   7364   5992 S  13.0   0.1   0:00.26 ssh
+ 2036 root      20   0  153892   5380   1436 R  12.5   0.1   0:00.25 mpirun
+ 2038 root      20   0  153892   5380   1436 R  12.5   0.1   0:00.25 mpirun
+ 2032 root      20   0  153892  17560  13616 S   2.5   0.2   0:00.05 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.14 top
+
+top - 04:24:22 up  4:52,  0 users,  load average: 3.46, 3.19, 2.51
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 21.2 us, 15.7 sy,  0.0 ni, 61.7 id,  0.2 wa,  0.0 hi,  1.2 si,  0.0 st
+MiB Mem :   7915.1 total,    792.1 free,   3145.4 used,   3977.6 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4561.1 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2039 root      20   0  465200 203476  12068 R  81.1   2.5   0:01.63 mm_mpi
+ 2036 root      20   0   11312   7860   6164 S   1.5   0.1   0:00.28 ssh
+ 2038 root      20   0   11312   8032   6340 S   1.5   0.1   0:00.28 ssh
+ 2032 root      20   0  293304  27124  22764 S   1.0   0.3   0:00.07 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.14 top
+ 2037 root      20   0   11312   7812   6116 S   0.0   0.1   0:00.26 ssh
+
+top - 04:24:24 up  4:52,  0 users,  load average: 3.59, 3.22, 2.52
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 25.4 us,  9.6 sy,  0.0 ni, 63.8 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    652.8 free,   3284.7 used,   3977.6 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4421.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2042 root      20   0  242788 162956   1244 R  19.0   2.0   0:00.38 mm_serial
+ 1408 root      20   0    7236   3100   2840 R   0.5   0.0   0:00.15 top
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+
+top - 04:24:26 up  4:52,  0 users,  load average: 3.59, 3.22, 2.52
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.6 us,  2.9 sy,  0.0 ni, 81.2 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    652.8 free,   3284.7 used,   3977.6 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4421.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2042 root      20   0  242788 186956   1244 R 100.0   2.3   0:02.47 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.15 top
+
+top - 04:24:28 up  4:52,  0 users,  load average: 3.38, 3.18, 2.51
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.6 us,  2.3 sy,  0.0 ni, 81.3 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st
+MiB Mem :   7915.1 total,    592.8 free,   3344.7 used,   3977.6 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4361.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2042 root      20   0  242788 210956   1244 R 100.0   2.6   0:04.54 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.15 top
+
+top - 04:24:30 up  4:52,  0 users,  load average: 3.38, 3.18, 2.51
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.1 us,  1.9 sy,  0.0 ni, 84.9 id,  0.0 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,    592.8 free,   3344.7 used,   3977.6 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4361.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2042 root      20   0  242788 236556   1244 R 100.0   2.9   0:06.61 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.15 top
+
+top - 04:24:32 up  4:52,  0 users,  load average: 3.38, 3.18, 2.51
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 18.6 us, 19.7 sy,  0.0 ni, 59.5 id,  0.1 wa,  0.0 hi,  2.1 si,  0.0 st
+MiB Mem :   7915.1 total,    332.3 free,   3574.1 used,   4008.7 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4132.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2050 root      20   0  465200 195288  11888 R  33.0   2.4   0:00.66 mm_mpi
+ 2049 root      20   0   11312   8088   6396 S  15.0   0.1   0:00.30 ssh
+ 2047 root      20   0   11312   8196   6504 S  14.5   0.1   0:00.29 ssh
+ 2048 root      20   0   11312   8108   6412 S  14.5   0.1   0:00.29 ssh
+ 2043 root      20   0  293304  26876  22520 S   5.0   0.3   0:00.10 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.15 top
+
+top - 04:24:34 up  4:52,  0 users,  load average: 3.43, 3.20, 2.52
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 33.1 us,  5.2 sy,  0.0 ni, 60.8 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st
+MiB Mem :   7915.1 total,    332.3 free,   3574.1 used,   4008.7 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4132.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2053 root      20   0  242788  47984   1100 R   4.5   0.6   0:00.09 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.15 top
+
+top - 04:24:36 up  4:52,  0 users,  load average: 3.43, 3.20, 2.52
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.8 us,  3.7 sy,  0.0 ni, 80.7 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st
+MiB Mem :   7915.1 total,    668.2 free,   3270.4 used,   3976.5 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4436.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2053 root      20   0  242788 181816   1164 R 100.0   2.2   0:02.15 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.15 top
+
+top - 04:24:39 up  4:52,  0 users,  load average: 3.23, 3.16, 2.51
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.5 us,  2.0 sy,  0.0 ni, 84.5 id,  0.0 wa,  0.0 hi,  0.9 si,  0.0 st
+MiB Mem :   7915.1 total,    645.8 free,   3292.9 used,   3976.3 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4413.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2053 root      20   0  242788 203344   1164 R 100.0   2.5   0:04.22 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.15 top
+
+top - 04:24:41 up  4:52,  0 users,  load average: 3.23, 3.16, 2.51
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.8 us,  1.6 sy,  0.0 ni, 86.9 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st
+MiB Mem :   7915.1 total,    645.8 free,   3292.9 used,   3976.3 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4413.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2053 root      20   0  242788 226876   1164 R 100.0   2.8   0:06.29 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.15 top
+
+top - 04:24:43 up  4:52,  0 users,  load average: 3.23, 3.16, 2.51
+Tasks:   8 total,   2 running,   6 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 20.2 us, 11.4 sy,  0.0 ni, 67.0 id,  0.1 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    885.2 free,   3054.7 used,   3975.2 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4651.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2058 root      20   0   11052   7592   6176 S  15.0   0.1   0:00.30 ssh
+ 2059 root      20   0   11052   7608   6204 R  15.0   0.1   0:00.30 ssh
+ 2060 root      20   0   11052   7716   6300 S  14.5   0.1   0:00.29 ssh
+ 2054 root      20   0  153892  17516  13576 S   2.5   0.2   0:00.05 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.15 top
+
+top - 04:24:45 up  4:52,  0 users,  load average: 3.37, 3.19, 2.53
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 24.9 us, 10.2 sy,  0.0 ni, 63.7 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st
+MiB Mem :   7915.1 total,    885.2 free,   3054.7 used,   3975.2 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4651.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2061 root      20   0  465200 207872  11664 R  85.0   2.6   0:01.70 mm_mpi
+ 2054 root      20   0  293304  27020  22664 S   1.0   0.3   0:00.07 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.15 top
+ 2058 root      20   0   11312   7872   6176 S   0.0   0.1   0:00.30 ssh
+ 2059 root      20   0   11312   7900   6204 S   0.0   0.1   0:00.30 ssh
+ 2060 root      20   0   11312   7996   6300 S   0.0   0.1   0:00.29 ssh
+
+top - 04:24:47 up  4:52,  0 users,  load average: 3.37, 3.19, 2.53
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 25.8 us,  7.1 sy,  0.0 ni, 66.0 id,  0.0 wa,  0.0 hi,  1.0 si,  0.0 st
+MiB Mem :   7915.1 total,    714.6 free,   3225.1 used,   3975.4 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4481.4 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2064 root      20   0  242788 170956   1244 R  60.0   2.1   0:01.20 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.15 top
+
+top - 04:24:49 up  4:52,  0 users,  load average: 3.18, 3.15, 2.52
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.5 us,  2.0 sy,  0.0 ni, 85.6 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st
+MiB Mem :   7915.1 total,    714.6 free,   3225.1 used,   3975.4 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4481.4 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2064 root      20   0  242788 196556   1244 R 100.0   2.4   0:03.27 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.15 top
+
+top - 04:24:51 up  4:52,  0 users,  load average: 3.18, 3.15, 2.52
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.6 us,  2.3 sy,  0.0 ni, 85.4 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st
+MiB Mem :   7915.1 total,    668.6 free,   3271.3 used,   3975.3 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4435.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2064 root      20   0  242788 222156   1244 R 100.0   2.7   0:05.34 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.15 top
+
+top - 04:24:53 up  4:52,  0 users,  load average: 3.18, 3.15, 2.52
+Tasks:   8 total,   4 running,   4 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 16.3 us,  5.2 sy,  0.0 ni, 77.9 id,  0.0 wa,  0.0 hi,  0.6 si,  0.0 st
+MiB Mem :   7915.1 total,    668.6 free,   3271.3 used,   3975.3 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4435.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2069 root      20   0  153892   5384   1444 R   8.5   0.1   0:00.17 mpirun
+ 2070 root      20   0  153892   5384   1444 R   8.5   0.1   0:00.17 mpirun
+ 2071 root      20   0  153892   5384   1444 R   8.5   0.1   0:00.17 mpirun
+ 2065 root      20   0  153892  17556  13616 S   4.0   0.2   0:00.08 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.15 top
+
+top - 04:24:55 up  4:52,  0 users,  load average: 2.93, 3.10, 2.51
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 23.4 us, 12.6 sy,  0.0 ni, 62.8 id,  0.0 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,    279.2 free,   3628.8 used,   4007.1 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4077.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2072 root      20   0  465200 205040  12036 R  74.5   2.5   0:01.49 mm_mpi
+ 2069 root      20   0   11312   7940   6248 S   7.0   0.1   0:00.31 ssh
+ 2071 root      20   0   11312   8024   6332 S   7.0   0.1   0:00.31 ssh
+ 2070 root      20   0   11312   8028   6332 S   6.5   0.1   0:00.30 ssh
+ 2065 root      20   0  293304  27120  22764 S   1.0   0.3   0:00.10 mpirun
+ 1408 root      20   0    7236   3100   2840 R   0.5   0.0   0:00.16 top
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+
+top - 04:24:57 up  4:52,  0 users,  load average: 2.93, 3.10, 2.51
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 24.7 us,  5.4 sy,  0.0 ni, 68.9 id,  0.0 wa,  0.0 hi,  0.9 si,  0.0 st
+MiB Mem :   7915.1 total,    279.2 free,   3628.8 used,   4007.1 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4077.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2075 root      20   0  242788 169276   1168 R  47.5   2.1   0:00.95 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.16 top
+
+top - 04:24:59 up  4:52,  0 users,  load average: 3.42, 3.20, 2.54
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.3 us,  2.2 sy,  0.0 ni, 81.8 id,  0.0 wa,  0.0 hi,  0.6 si,  0.0 st
+MiB Mem :   7915.1 total,    658.4 free,   3281.7 used,   3974.9 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4425.0 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2075 root      20   0  242788 193276   1168 R 100.0   2.4   0:03.02 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.16 top
+
+top - 04:25:01 up  4:52,  0 users,  load average: 3.42, 3.20, 2.54
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.1 us,  2.2 sy,  0.0 ni, 85.2 id,  0.0 wa,  0.0 hi,  0.4 si,  0.0 st
+MiB Mem :   7915.1 total,    658.4 free,   3281.7 used,   3974.9 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4425.0 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2075 root      20   0  242788 218876   1168 R 100.0   2.7   0:05.08 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.16 top
+
+top - 04:25:03 up  4:52,  0 users,  load average: 3.42, 3.20, 2.54
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.1 us,  3.1 sy,  0.0 ni, 83.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st
+MiB Mem :   7915.1 total,    845.3 free,   3094.9 used,   3975.0 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4611.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2076 root      20   0   44504   8636   7316 R   0.5   0.1   0:00.01 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.16 top
+
+top - 04:25:05 up  4:52,  0 users,  load average: 3.30, 3.18, 2.54
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 21.7 us, 12.9 sy,  0.0 ni, 64.2 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st
+MiB Mem :   7915.1 total,    845.3 free,   3094.9 used,   3975.0 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4611.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2083 root      20   0  465200 205108  12100 R  65.5   2.5   0:01.31 mm_mpi
+ 2080 root      20   0   11312   8004   6308 S  14.0   0.1   0:00.28 ssh
+ 2081 root      20   0   11312   7892   6196 S  14.0   0.1   0:00.28 ssh
+ 2082 root      20   0   11312   7872   6176 S  14.0   0.1   0:00.28 ssh
+ 2076 root      20   0  293304  27076  22716 S   3.5   0.3   0:00.08 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.16 top
+
+top - 04:25:07 up  4:52,  0 users,  load average: 3.30, 3.18, 2.54
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 23.0 us,  4.9 sy,  0.0 ni, 71.0 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st
+MiB Mem :   7915.1 total,    685.5 free,   3254.3 used,   3975.3 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4452.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2086 root      20   0  242788 169296   1188 R  49.5   2.1   0:00.99 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.16 top
+
+top - 04:25:10 up  4:52,  0 users,  load average: 3.12, 3.14, 2.53
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.8 us,  1.7 sy,  0.0 ni, 85.9 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st
+MiB Mem :   7915.1 total,    658.1 free,   3282.0 used,   3975.0 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4424.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2086 root      20   0  242788 194896   1188 R 100.0   2.4   0:03.06 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.16 top
+
+top - 04:25:12 up  4:52,  0 users,  load average: 3.12, 3.14, 2.53
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.1 us,  2.2 sy,  0.0 ni, 85.2 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :   7915.1 total,    658.1 free,   3282.0 used,   3975.0 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4424.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2086 root      20   0  242788 218896   1188 R 100.0   2.7   0:05.13 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.16 top
+
+top - 04:25:14 up  4:52,  0 users,  load average: 3.12, 3.14, 2.53
+Tasks:   8 total,   4 running,   4 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.0 us,  3.8 sy,  0.0 ni, 82.3 id,  0.0 wa,  0.0 hi,  0.9 si,  0.0 st
+MiB Mem :   7915.1 total,    852.4 free,   3087.7 used,   3975.1 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4618.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2087 root      20   0  153892  17524  13584 S   4.5   0.2   0:00.09 mpirun
+ 2091 root      20   0  153892   5420   1480 R   1.0   0.1   0:00.02 mpirun
+ 2092 root      20   0  153892   5420   1480 R   1.0   0.1   0:00.02 mpirun
+ 2093 root      20   0  153892   5420   1480 R   1.0   0.1   0:00.02 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.16 top
+
+top - 04:25:16 up  4:52,  0 users,  load average: 3.27, 3.17, 2.54
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 22.7 us, 13.0 sy,  0.0 ni, 62.4 id,  0.0 wa,  0.0 hi,  1.8 si,  0.0 st
+MiB Mem :   7915.1 total,    852.4 free,   3087.7 used,   3975.1 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4618.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2094 root      20   0  465200 205128  12124 R  68.0   2.5   0:01.36 mm_mpi
+ 2091 root      20   0   11312   8104   6408 S  14.0   0.1   0:00.30 ssh
+ 2092 root      20   0   11312   7900   6204 S  14.0   0.1   0:00.30 ssh
+ 2093 root      20   0   11312   7896   6200 S  13.5   0.1   0:00.29 ssh
+ 2087 root      20   0  293304  27044  22692 S   2.0   0.3   0:00.13 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.16 top
+
+top - 04:25:18 up  4:52,  0 users,  load average: 3.27, 3.17, 2.54
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 25.7 us,  5.1 sy,  0.0 ni, 67.9 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    770.0 free,   3169.8 used,   3975.2 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4536.7 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2097 root      20   0  242788 169304   1192 R  49.0   2.1   0:00.98 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.16 top
+
+top - 04:25:20 up  4:52,  0 users,  load average: 3.09, 3.14, 2.54
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.6 us,  1.6 sy,  0.0 ni, 85.1 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st
+MiB Mem :   7915.1 total,    770.0 free,   3169.8 used,   3975.2 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4536.7 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2097 root      20   0  242788 193304   1192 R 100.0   2.4   0:03.05 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.16 top
+
+top - 04:25:22 up  4:53,  0 users,  load average: 3.09, 3.14, 2.54
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.3 us,  2.0 sy,  0.0 ni, 84.5 id,  0.0 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,    718.2 free,   3221.7 used,   3975.2 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4484.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2097 root      20   0  242788 218904   1192 R 100.0   2.7   0:05.13 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.16 top
+
+top - 04:25:24 up  4:53,  0 users,  load average: 3.09, 3.14, 2.54
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.2 us,  3.7 sy,  0.0 ni, 82.8 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st
+MiB Mem :   7915.1 total,    718.2 free,   3221.7 used,   3975.2 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4484.9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2098 root      20   0   62736  16352  12968 R   1.5   0.2   0:00.03 mpirun
+ 1408 root      20   0    7236   3100   2840 R   0.5   0.0   0:00.17 top
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+
+top - 04:25:26 up  4:53,  0 users,  load average: 2.92, 3.10, 2.53
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 22.3 us, 13.6 sy,  0.0 ni, 62.6 id,  0.0 wa,  0.0 hi,  1.4 si,  0.0 st
+MiB Mem :   7915.1 total,    361.3 free,   3546.4 used,   4007.4 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4160.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2105 root      20   0  465200 203560  12152 R  66.0   2.5   0:01.32 mm_mpi
+ 2104 root      20   0   11312   8108   6412 S  14.0   0.1   0:00.28 ssh
+ 2102 root      20   0   11312   7852   6156 S  13.5   0.1   0:00.27 ssh
+ 2103 root      20   0   11312   8112   6416 S  13.5   0.1   0:00.27 ssh
+ 2098 root      20   0  293304  27032  22676 S   2.5   0.3   0:00.08 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.17 top
+
+top - 04:25:28 up  4:53,  0 users,  load average: 2.92, 3.10, 2.53
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 22.9 us,  3.9 sy,  0.0 ni, 71.7 id,  0.0 wa,  0.0 hi,  1.4 si,  0.0 st
+MiB Mem :   7915.1 total,    361.3 free,   3546.4 used,   4007.4 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4160.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2108 root      20   0  242788 167684   1176 R  42.5   2.1   0:00.85 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.17 top
+
+top - 04:25:30 up  4:53,  0 users,  load average: 2.93, 3.10, 2.53
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.8 us,  3.3 sy,  0.0 ni, 80.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st
+MiB Mem :   7915.1 total,    744.0 free,   3195.8 used,   3975.3 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4510.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2108 root      20   0  242788 191684   1176 R 100.0   2.4   0:02.92 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.17 top
+
+top - 04:25:32 up  4:53,  0 users,  load average: 2.93, 3.10, 2.53
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.2 us,  2.7 sy,  0.0 ni, 83.0 id,  0.0 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,    744.0 free,   3195.8 used,   3975.3 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4510.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2108 root      20   0  242788 217284   1176 R 100.0   2.7   0:04.99 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.17 top
+
+top - 04:25:34 up  4:53,  0 users,  load average: 2.93, 3.10, 2.53
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.9 us,  3.3 sy,  0.0 ni, 82.5 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st
+MiB Mem :   7915.1 total,    695.8 free,   3244.0 used,   3975.3 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4462.4 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2108 root      20   0  242788 241284   1176 R 100.0   3.0   0:07.06 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.17 top
+
+top - 04:25:36 up  4:53,  0 users,  load average: 4.21, 3.36, 2.62
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 19.9 us, 12.8 sy,  0.0 ni, 66.2 id,  0.0 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,    695.8 free,   3244.0 used,   3975.3 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4462.4 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2116 root      20   0  465200 203532  12120 R  57.5   2.5   0:01.15 mm_mpi
+ 2113 root      20   0   11312   8028   6332 S  14.0   0.1   0:00.28 ssh
+ 2115 root      20   0   11312   7992   6300 S  13.5   0.1   0:00.27 ssh
+ 2114 root      20   0   11312   8100   6404 S  13.0   0.1   0:00.26 ssh
+ 2109 root      20   0  293304  26932  22576 S   3.0   0.3   0:00.06 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.17 top
+
+top - 04:25:38 up  4:53,  0 users,  load average: 4.21, 3.36, 2.62
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 24.8 us,  5.2 sy,  0.0 ni, 69.4 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :   7915.1 total,    767.4 free,   3172.5 used,   3975.2 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4534.1 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2119 root      20   0  242788 166104   1196 R  32.0   2.0   0:00.64 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.17 top
+
+top - 04:25:41 up  4:53,  0 users,  load average: 3.96, 3.32, 2.61
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.4 us,  2.4 sy,  0.0 ni, 84.1 id,  0.0 wa,  0.0 hi,  1.0 si,  0.0 st
+MiB Mem :   7915.1 total,    735.8 free,   3204.1 used,   3975.2 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4502.5 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2119 root      20   0  242788 190104   1196 R 100.0   2.3   0:02.71 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.17 top
+
+top - 04:25:43 up  4:53,  0 users,  load average: 3.96, 3.32, 2.61
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.9 us,  3.2 sy,  0.0 ni, 82.1 id,  0.1 wa,  0.0 hi,  0.7 si,  0.0 st
+MiB Mem :   7915.1 total,    735.8 free,   3204.1 used,   3975.2 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4502.5 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2119 root      20   0  242788 214104   1196 R 100.0   2.6   0:04.79 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.17 top
+
+top - 04:25:45 up  4:53,  0 users,  load average: 3.96, 3.32, 2.61
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.9 us,  3.6 sy,  0.0 ni, 82.8 id,  0.0 wa,  0.0 hi,  0.6 si,  0.0 st
+MiB Mem :   7915.1 total,    694.3 free,   3245.6 used,   3975.2 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4461.0 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2119 root      20   0  242788 238104   1196 R 100.0   2.9   0:06.84 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.17 top
+
+top - 04:25:47 up  4:53,  0 users,  load average: 3.96, 3.34, 2.62
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 17.9 us, 13.4 sy,  0.0 ni, 67.0 id,  0.0 wa,  0.0 hi,  1.7 si,  0.0 st
+MiB Mem :   7915.1 total,    694.3 free,   3245.6 used,   3975.2 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4461.0 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2127 root      20   0  465200 200260  12056 R  47.0   2.5   0:00.94 mm_mpi
+ 2124 root      20   0   11312   7892   6196 S  14.5   0.1   0:00.29 ssh
+ 2125 root      20   0   11312   7960   6268 S  14.5   0.1   0:00.29 ssh
+ 2126 root      20   0   11312   7984   6288 S  13.5   0.1   0:00.27 ssh
+ 2120 root      20   0  293304  27088  22732 S   3.5   0.3   0:00.07 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.06 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.17 top
+
+top - 04:25:49 up  4:53,  0 users,  load average: 3.96, 3.34, 2.62
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 27.4 us,  4.0 sy,  0.0 ni, 67.5 id,  0.0 wa,  0.0 hi,  1.1 si,  0.0 st
+MiB Mem :   7915.1 total,    770.9 free,   3168.8 used,   3975.4 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4537.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2130 root      20   0  242788 164452   1144 R  26.9   2.0   0:00.54 mm_serial
+ 1404 root      20   0    4496   3408   3232 S   0.5   0.0   0:00.07 run_experiments
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.17 top
+
+top - 04:25:51 up  4:53,  0 users,  load average: 3.72, 3.30, 2.61
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.5 us,  3.0 sy,  0.0 ni, 80.6 id,  0.0 wa,  0.0 hi,  0.9 si,  0.0 st
+MiB Mem :   7915.1 total,    770.9 free,   3168.8 used,   3975.4 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4537.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2130 root      20   0  242788 188452   1144 R 100.0   2.3   0:02.60 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.07 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.17 top
+
+top - 04:25:53 up  4:53,  0 users,  load average: 3.72, 3.30, 2.61
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.8 us,  2.6 sy,  0.0 ni, 80.7 id,  0.0 wa,  0.0 hi,  0.9 si,  0.0 st
+MiB Mem :   7915.1 total,    706.4 free,   3233.3 used,   3975.4 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4473.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2130 root      20   0  242788 212452   1144 R 100.0   2.6   0:04.67 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.07 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.17 top
+
+top - 04:25:55 up  4:53,  0 users,  load average: 3.72, 3.30, 2.61
+Tasks:   5 total,   2 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.9 us,  3.6 sy,  0.0 ni, 80.4 id,  0.0 wa,  0.0 hi,  1.0 si,  0.0 st
+MiB Mem :   7915.1 total,    706.4 free,   3233.3 used,   3975.4 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4473.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2130 root      20   0  242788 236452   1144 R 100.0   2.9   0:06.74 mm_serial
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.07 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.17 top
+
+top - 04:25:57 up  4:53,  0 users,  load average: 3.50, 3.26, 2.60
+Tasks:   9 total,   2 running,   7 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.6 us, 13.5 sy,  0.0 ni, 70.5 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st
+MiB Mem :   7915.1 total,    346.3 free,   3561.3 used,   4007.5 buff/cache
+MiB Swap:   2048.0 total,   2037.9 free,     10.1 used.   4145.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2138 root      20   0  465200 196796  11792 R  38.0   2.4   0:00.76 mm_mpi
+ 2135 root      20   0   11312   7976   6280 S  15.0   0.1   0:00.30 ssh
+ 2137 root      20   0   11312   7888   6196 S  14.5   0.1   0:00.29 ssh
+ 2136 root      20   0   11312   8056   6360 S  13.5   0.1   0:00.27 ssh
+ 2131 root      20   0  293304  27092  22736 S   4.0   0.3   0:00.08 mpirun
+    1 root      20   0   15436   7360   7324 S   0.0   0.1   0:00.10 sshd
+    7 root      20   0    4628   3372   3204 S   0.0   0.0   0:00.72 bash
+ 1404 root      20   0    4496   3408   3232 S   0.0   0.0   0:00.07 run_experiments
+ 1408 root      20   0    7236   3100   2840 R   0.0   0.0   0:00.17 top
